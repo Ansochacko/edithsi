@@ -3,6 +3,7 @@ import { OPERATOR, LINKEDIN_URL, GITHUB_URL } from '../config';
 import { getAdvertiseContent } from '../data/advertiseContent';
 import {
   AUDIENCE_SLUGS,
+  LANGUAGES,
   PLATFORM_SLUGS,
   getDictionary,
   getPagePath,
@@ -40,6 +41,7 @@ const FOOTER_LABELS: Record<
     survey: string;
     glossary: string;
     guidesHeading: string;
+    languagesHeading: string;
     guideRemote: string;
     guideTax: string;
     guideBenefits: string;
@@ -55,6 +57,7 @@ const FOOTER_LABELS: Record<
     survey: 'State of AI Work Survey',
     glossary: 'AI-Training Glossary',
     guidesHeading: 'Guides & Disclosures',
+    languagesHeading: 'Languages',
     guideRemote: 'Remote & Side Jobs Guide',
     guideTax: 'Taxes, Toiminimi & YEL (2026)',
     guideBenefits: 'Unemployment Benefits & AI Work',
@@ -69,6 +72,7 @@ const FOOTER_LABELS: Record<
     survey: 'Tekoälytyön tila Suomessa -kysely',
     glossary: 'Tekoälykoulutuksen sanasto',
     guidesHeading: 'Oppaat ja lakitiedot',
+    languagesHeading: 'Kielet',
     guideRemote: 'Etätyö ja sivutyö kotoa -opas',
     guideTax: 'Verotus, toiminimi ja YEL (2026)',
     guideBenefits: 'Työttömyysturva ja tekoälytyö',
@@ -83,6 +87,7 @@ const FOOTER_LABELS: Record<
     survey: 'Enkät om AI-arbete i Norden',
     glossary: 'AI-träningsordlista',
     guidesHeading: 'Guider & Juridik',
+    languagesHeading: 'Språk',
     guideRemote: 'Guide till distans- & extrajobb',
     guideTax: 'Skatt, F-skatt & YEL (2026)',
     guideBenefits: 'A-kassa och AI-träningsarbete',
@@ -97,6 +102,7 @@ const FOOTER_LABELS: Record<
     survey: 'Umfrage: KI-Arbeit in Europa',
     glossary: 'KI-Training-Glossar',
     guidesHeading: 'Ratgeber & Rechtliches',
+    languagesHeading: 'Sprachen',
     guideRemote: 'Ratgeber: Remote- & Nebenjobs',
     guideTax: 'Steuern, Freiberufler & YEL (2026)',
     guideBenefits: 'Arbeitslosengeld & KI-Arbeit',
@@ -111,6 +117,7 @@ const FOOTER_LABELS: Record<
     survey: 'Enquête sur le travail IA en Europe',
     glossary: 'Glossaire de l’entraînement IA',
     guidesHeading: 'Guides & Mentions légales',
+    languagesHeading: 'Langues',
     guideRemote: 'Guide télétravail & revenu complémentaire',
     guideTax: 'Fiscalité, URSSAF & YEL (2026)',
     guideBenefits: 'Allocations chômage et travail IA',
@@ -125,6 +132,7 @@ const FOOTER_LABELS: Record<
     survey: 'Encuesta sobre trabajo de IA en Europa',
     glossary: 'Glosario de entrenamiento de IA',
     guidesHeading: 'Guías y Aviso legal',
+    languagesHeading: 'Idiomas',
     guideRemote: 'Guía de trabajo remoto e ingresos extra',
     guideTax: 'Impuestos, autónomos y YEL (2026)',
     guideBenefits: 'Prestación por desempleo y trabajo IA',
@@ -151,6 +159,20 @@ const advertiseLabel = getAdvertiseContent(lang).footerLabel;
         {' · '}
         <a href="/llms.txt" class="site-footer__link">llms.txt</a>
       </p>
+      <nav aria-label={fl.languagesHeading}>
+        <span class="site-footer__heading">{fl.languagesHeading}</span>
+        <ul class="site-footer__links">
+          {
+            LANGUAGES.map((code) => (
+              <li>
+                <a href={getPagePath(code, 'home')} class="site-footer__link" hreflang={code} lang={code}>
+                  {getDictionary(code).langNative}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </nav>
     </div>
 
     <div class="site-footer__nav-cols">

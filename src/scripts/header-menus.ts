@@ -1,6 +1,8 @@
 export function initHeaderMenus(): void {
   const menus = Array.from(
-    document.querySelectorAll<HTMLDetailsElement>('#lang-menu-details, #for-you-menu-details')
+    document.querySelectorAll<HTMLDetailsElement>(
+      '#lang-menu-details, #for-you-menu-details, #platforms-menu-details'
+    )
   );
   if (!menus.length) return;
 

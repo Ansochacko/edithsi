@@ -1,0 +1,70 @@
+---
+import { CHECKED_ON } from '../config';
+import type { QuickFactsContent } from '../data/quickFacts';
+
+interface LinkItem {
+  href: string;
+  label: string;
+}
+
+interface Props {
+  facts: QuickFactsContent;
+  links?: LinkItem[];
+}
+
+const { facts, links = [] } = Astro.props;
+---
+
+<section class="quick-facts" aria-label={facts.heading}>
+  <h2 class="quick-facts__heading">
+    {facts.heading}
+    <span class="quick-facts__date">
+      · <time datetime={CHECKED_ON}>{CHECKED_ON}</time>
+    </span>
+  </h2>
+  <p class="quick-facts__verdict">{facts.verdict}</p>
+  <table class="quick-facts__table">
+    <tbody>
+      <tr>
+        <th scope="row">{facts.payLabel}</th>
+        <td>{facts.pay}</td>
+      </tr>
+      <tr>
+        <th scope="row">{facts.requirementsLabel}</th>
+        <td>{facts.requirements}</td>
+      </tr>
+    </tbody>
+  </table>
+  <div class="quick-facts__cols">
+    <div>
+      <h3 class="quick-facts__sub">{facts.prosLabel}</h3>
+      <ul class="quick-facts__list">
+        {facts.pros.map((item) => (
+          <li>{item}</li>
+        ))}
+      </ul>
+    </div>
+    <div>
+      <h3 class="quick-facts__sub">{facts.consLabel}</h3>
+      <ul class="quick-facts__list">
+        {facts.cons.map((item) => (
+          <li>{item}</li>
+        ))}
+      </ul>
+    </div>
+  </div>
+  {
+    links.length > 0 && (
+      <div class="quick-facts__also">
+        <h3 class="quick-facts__sub">{facts.alsoLabel}</h3>
+        <ul class="quick-facts__links">
+          {links.map((link) => (
+            <li>
+              <a href={link.href}>{link.label}</a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    )
+  }
+</section>

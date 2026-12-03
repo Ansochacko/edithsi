@@ -27,6 +27,14 @@ export interface DatasetSchemaOptions {
   latestCsvUrl: string;
 }
 
+export interface ReviewSchemaOptions {
+  itemName: string;
+  itemUrl: string;
+  reviewBody: string;
+  positiveNotes: string[];
+  negativeNotes: string[];
+}
+
 export interface SchemaOptions {
   lang: Lang;
   canonicalUrl: string;
@@ -40,6 +48,7 @@ export interface SchemaOptions {
   };
   faqs?: FaqSchemaItem[];
   dataset?: DatasetSchemaOptions;
+  review?: ReviewSchemaOptions;
   dateModified?: string;
 }
 
@@ -209,6 +218,34 @@ export function buildJsonLdGraph(opts: SchemaOptions): Record<string, unknown> {
           name: 'Edithsi AI Work Pay Index (Latest) CSV',
         },
       ],
+    });
+  }
+
+  if (opts.review) {
+    const asNotes = (items: string[]) => ({
+      '@type': 'ItemList',
+      itemListElement: items.map((name, idx) => ({
+        '@type': 'ListItem',
+        position: idx + 1,
+        name,
+      })),
+    });
+    graph.push({
+      '@type': 'Review',
+      '@id': `${opts.canonicalUrl}#review`,
+      itemReviewed: {
+        '@type': 'Organization',
+        name: opts.review.itemName,
+        url: opts.review.itemUrl,
+      },
+      author: { '@id': personId },
+      publisher: { '@id': orgId },
+      datePublished: CHECKED_ON,
+      dateModified: pageModified,
+      inLanguage: opts.lang,
+      reviewBody: opts.review.reviewBody,
+      positiveNotes: asNotes(opts.review.positiveNotes),
+      negativeNotes: asNotes(opts.review.negativeNotes),
     });
   }
 

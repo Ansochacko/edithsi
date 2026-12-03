@@ -2,7 +2,9 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import FaqList from '../FaqList.astro';
 import AuthorBox from '../AuthorBox.astro';
+import QuickFacts from '../QuickFacts.astro';
 import platforms from '../../data/platforms.json';
+import { getPlatformQuickFacts } from '../../data/quickFacts';
 import rolesRaw from '../../data/roles.json';
 import { CHECKED_ON, buildGoUrl, buildMicro1GoUrl } from '../../config';
 import { getComparePageContent, getPlatformPageContent } from '../../data/platformContent';
@@ -31,8 +33,33 @@ const platform = platforms.find((p) => p.slug === slug)!;
 const content = getPlatformPageContent(lang, slug);
 const comparePage = getComparePageContent(lang);
 const payIndexPage = getPayIndexPageContent(lang);
+const quickFacts = getPlatformQuickFacts(lang, slug);
 const isMercor = slug === 'mercor';
 const isMicro1 = slug === 'micro1';
+
+const RELATED_LABELS: Record<Lang, { payIndex: string; finnish: string }> = {
+  en: { payIndex: 'AI Work Pay Index', finnish: 'Finnish edition' },
+  fi: { payIndex: 'Palkkioindeksi', finnish: 'Finnish edition' },
+  sv: { payIndex: 'Ersättningsindex', finnish: 'Suomeksi' },
+  de: { payIndex: 'Honorar-Index', finnish: 'Finnische Ausgabe' },
+  fr: { payIndex: 'Indice des tarifs', finnish: 'Édition finnoise' },
+  es: { payIndex: 'Índice salarial', finnish: 'Edición en finés' },
+};
+const relatedLabels = RELATED_LABELS[lang];
+const audienceLinks = [...platform.audiences]
+  .sort((a, b) => (a === 'software' ? -1 : b === 'software' ? 1 : 0))
+  .map((aud) => ({
+    href: getAudiencePath(lang, aud as AudienceSlug),
+    label: t.audiences[aud as AudienceSlug].label,
+  }));
+const siblingSlug = slug === 'mindrift' ? 'outlier' : 'mindrift';
+const sibling = platforms.find((item) => item.slug === siblingSlug)!;
+const alsoLinks = [
+  ...audienceLinks,
+  { href: getPlatformPath(lang, siblingSlug), label: sibling.name },
+  { href: getPagePath(lang, 'pay-index'), label: relatedLabels.payIndex },
+  ...(lang === 'fi' ? [] : [{ href: getPagePath('fi' as const, 'home'), label: relatedLabels.finnish }]),
+];
 
 const breadcrumbs = [
   { name: t.nav.home, url: getPagePath(lang, 'home') },
@@ -280,6 +307,13 @@ const ui = UI_LABELS[lang];
   breadcrumbs={breadcrumbs}
   articleSchema={{ datePublished: CHECKED_ON, dateModified: CHECKED_ON }}
   faqsSchema={content.faqs}
+  reviewSchema={{
+    itemName: platform.name,
+    itemUrl: platform.official_url,
+    reviewBody: quickFacts.verdict,
+    positiveNotes: quickFacts.pros,
+    negativeNotes: quickFacts.cons,
+  }}
 >
   <section class="section">
     <div class="container">
@@ -291,6 +325,8 @@ const ui = UI_LABELS[lang];
       <div class="direct-answer-box" role="region" aria-label={ui.directAnswerLabel}>
         <p class="direct-answer-box__text">{content.directAnswer}</p>
       </div>
+
+      <QuickFacts facts={quickFacts} links={alsoLinks} />
 
       <div class="disclosure-banner" role="note" aria-label={ui.disclosureLabel}>
         <p>{content.fairnessDisclosure}</p>

@@ -68,9 +68,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'mercor',
       lang: 'en',
       reviewStatus: 'APPROVED',
-      title: 'Mercor Review & Pay (2026): Honest Guide | Edithsi',
+      title: 'Mercor Review (2026): $35–180/h, Is It Legit? | Edithsi',
       metaDescription:
-        'Is Mercor legit for European specialists? Verified 2026-11-05 posted pay ($35–180/h), Stripe payouts, AI interview steps, and EU tax notes.',
+        'Independent Mercor review for Europe, checked 2026-11-05. Posted pay $35–180/h, weekly Stripe payouts, and which pools hire in Finland and the EU.',
       h1: 'Is Mercor Legit? Posted Pay, How It Works & EU Guide (2026)',
       directAnswer:
         'Mercor is a US-based talent platform (work.mercor.com) that hires remote domain specialists for AI model evaluation, rubric grading, and prompt engineering across standing pools paying $35–180/h (Finance rates set per project; verified 2026-11-05). Independent contractors in Finland, the EU/EEA, the UK, the US, and Canada can apply remotely, though individual client projects vary in geographic availability and never guarantee weekly hours.',
@@ -133,9 +133,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'mindrift',
       lang: 'en',
       reviewStatus: 'APPROVED',
-      title: 'Mindrift Review & Pay (2026): Toloka AI Guide | Edithsi',
+      title: 'Mindrift Review (2026): $15–100+/h Task Pay | Edithsi',
       metaDescription:
-        'How does Mindrift work in Europe? Verified 2026-11-05 posted rates ($15–100+/h), Toloka AI BV task payouts, 90+ domains, and EU eligibility.',
+        'Independent Mindrift review (Toloka AI), checked 2026-11-05. Task pay $15–100+/h, bi-weekly payouts, 90+ domains, and which tracks are open in Europe.',
       h1: 'How Does Mindrift Work? Posted Pay ($15–100+/h) & Tasks',
       directAnswer:
         'Mindrift (mindrift.ai) is an AI-training platform operated by Toloka AI BV that hires freelance writers and subject-matter experts across 90+ domains to write prompts, grade model responses, and edit outputs at posted rates of $15–100+/h (checked 2026-11-05). It accepts remote contributors in Finland and across the EU/EEA across 20+ languages, though its Medicine track specifically requires licensed US physicians.',
@@ -198,9 +198,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'alignerr',
       lang: 'en',
       reviewStatus: 'APPROVED',
-      title: 'Alignerr Review & Pay (2026): EU ID Rules | Edithsi',
+      title: 'Alignerr Review (2026): $15–120/h & US ID Rule | Edithsi',
       metaDescription:
-        'Is Alignerr open in Europe? Verified 2026-11-05 pay ($15–120/h), Labelbox projects, Zara AI interview, and critical US-ID Persona caveat.',
+        'Independent Alignerr review (Labelbox), checked 2026-11-05. Public role cards at $15–120/h, and the US-only ID rule Europeans should check before applying.',
       h1: 'Is Alignerr Open in Europe? Posted Pay, ID Rules & Review',
       directAnswer:
         'Alignerr (alignerr.com), operated by Labelbox, Inc., hires remote specialists to align generative AI models, grade coding and ethics rubrics, and build voice/language datasets at posted role rates of $15–120/h (with a homepage badge citing an $80/hr average; checked 2026-11-05). While Alignerr’s general FAQ welcomes global applicants, its official Visa FAQ states that Persona identity verification only accepts US IDs and US/Canada phone numbers—a critical caveat European applicants must verify before investing time.',
@@ -263,9 +263,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'outlier',
       lang: 'en',
       reviewStatus: 'APPROVED',
-      title: 'Outlier AI Review & Pay (2026): EU Guide | Edithsi',
+      title: 'Outlier AI Review (2026): Weekly Pay, 50+ Countries | Edithsi',
       metaDescription:
-        'How does Outlier AI work in Europe? Verified 2026-11-05 guide to weekly PayPal/AirTM payouts, 50+ countries, screenings, and contractor rules.',
+        'Independent Outlier AI review, checked 2026-11-05. Weekly Tuesday PayPal, AirTM, or ACH pay in 50+ countries, including the EU. No single public hourly rate.',
       h1: 'How Does Outlier AI Work? Weekly Pay, Screening & Facts',
       directAnswer:
         'Outlier (outlier.ai), operated by Scale AI / Smart Ecosystems, is a large remote AI-training platform where contributors write complex domain prompts, design grading rubrics, and rank LLM outputs across Coding, STEM, and 50+ language locales. As checked on 2026-11-05, Outlier does not publish a single fixed hourly rate on its public overview (marked TBD per project and location), but it openly accepts residents across 50+ countries—including Finland and Europe—with weekly Tuesday payouts via PayPal, AirTM, or ACH.',
@@ -328,9 +328,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'micro1',
       lang: 'en',
       reviewStatus: 'APPROVED',
-      title: 'micro1 Review & Pay (2026): AI Trainer Guide | Edithsi',
+      title: 'micro1 Review (2026): AI Interview & Expert Roles | Edithsi',
       metaDescription:
-        'How does micro1 work for AI trainers in Europe? Verified 2026-11-05 guide to Realm, Cortex, Medical Index, AI interviews, and contractor rules.',
+        'Independent micro1 review for Europe, checked 2026-11-05. AI interview, Realm and Cortex, and why public pay is set per role instead of one hourly range.',
       h1: 'How Does micro1 Work for AI Trainers? AI Interview & Roles',
       directAnswer:
         'micro1 (micro1.ai/experts), operated by micro1 Inc., recruits global domain experts in Software Engineering, Finance, Healthcare, Legal, and Academic Research to generate human training data for frontier AI labs across programs like Realm, Cortex, and Medical Index. As checked on 2026-11-05, micro1 lists compensation as TBD on its public overview page ("Competitive compensation for expert knowledge" with rates posted per role listing) and welcomes remote experts worldwide, including Finland and Europe.',
@@ -393,9 +393,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'handshake-ai',
       lang: 'en',
       reviewStatus: 'APPROVED',
-      title: 'Handshake AI Review & Pay (2026): US-Only Rule | Edithsi',
+      title: 'Handshake AI Review (2026): Up to $150/h, US-Only | Edithsi',
       metaDescription:
-        'Who can join Handshake AI (MOVE Program)? Verified 2026-11-05 pay (up to $150/h), tracks, and strict US-only work authorization rules.',
+        'Independent Handshake AI review, checked 2026-11-05. Pay up to $150/h by track, but only with US residence and eligible work authorization. Europe is not eligible.',
       h1: 'Who Can Join Handshake AI? Pay (Up to $150/h) & US-Only Rule',
       directAnswer:
         'Handshake AI (joinhandshake.com/move-program/), operated by Handshake through its Handshake AI Fellowship and MOVE Program, pays degree holders up to $17–150/h for academic and professional LLM training and model validation (checked 2026-11-05). However, Handshake AI is strictly US-ONLY: you must be physically based in the United States with eligible US work authorization, meaning residents in Finland and Europe cannot participate.',
@@ -460,9 +460,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'mercor',
       lang: 'fi',
       reviewStatus: 'APPROVED',
-      title: 'Mercor kokemuksia & palkka (2026): Suomi-opas | Edithsi',
+      title: 'Mercor kokemuksia (2026): palkka 35–180 $/h | Edithsi',
       metaDescription:
-        'Onko Mercor luotettava Suomessa? Tarkistetut (2026-11-05) tuntipalkat ($35–180/h), Stripe-maksut, tekoälyhaastattelu sekä Vero.fi ja YEL-ohjeet.',
+        'Onko Mercor luotettava Suomessa? Tarkistettu 2026-11-05: ilmoitettu palkka 35–180 $/h, viikoittainen Stripe, tekoälyhaastattelu ja EU-kelpoisuus.',
       h1: 'Onko Mercor luotettava? Ilmoitetut palkat, haku & Suomi-opas (2026)',
       directAnswer:
         'Mercor (work.mercor.com) on yhdysvaltalainen asiantuntija-alusta, joka rekrytoi etätyöhön eri alojen ammattilaisia tekoälymallien arviointiin (evals), arvostelukriteerien laatimiseen ja kehotteiden testaamiseen ilmoitetulla tuntipalkalla $35–180/h (Finance-rooleissa projektikohtainen; tarkistettu 2026-11-05). Suomessa ja muualla EU/ETA-alueella asuvat itsenäiset ammatinharjoittajat voivat hakea etänä, mutta yksittäisten asiakasprojektien maakohtaiset vaatimukset vaihtelevat eikä työtunteja koskaan taata.',
@@ -525,9 +525,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'mindrift',
       lang: 'fi',
       reviewStatus: 'APPROVED',
-      title: 'Mindrift kokemuksia & palkka (2026): Suomi-opas | Edithsi',
+      title: 'Mindrift kokemuksia (2026): 15–100+ $/h tehtäväpalkka | Edithsi',
       metaDescription:
-        'Miten Mindrift toimii Suomessa? Tarkistetut (2026-11-05) palkkiot ($15–100+/h), Toloka AI BV:n tehtävämaksut, 90+ alaa ja verotusohjeet.',
+        'Miten Mindrift toimii Suomessa? Tarkistettu 2026-11-05: Toloka AI, tehtäväpalkka 15–100+ $/h, kahden viikon maksut ja 90+ alaa. Lääketiede on US-rajoitettu.',
       h1: 'Miten Mindrift toimii? Ilmoitetut palkat ($15–100+/h) & tehtävät',
       directAnswer:
         'Mindrift (mindrift.ai) on Toloka AI BV:n ylläpitämä tekoälyn koulutusalusta, joka palkkaa kirjoittajia ja yli 90 erikoisalan asiantuntijoita laatimaan kehotteita, arvioimaan kielimallien vastauksia ja muokkaamaan tekstejä ilmoitetulla tasolla $15–100+/h (tarkistettu 2026-11-05). Alusta hyväksyy etätekijöitä Suomesta ja muualta EU/ETA-alueelta yli 20 kielellä, mutta sen lääketieteen (Medicine) linja edellyttää yhdysvaltalaista lääkärinlupaa.',
@@ -590,9 +590,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'alignerr',
       lang: 'fi',
       reviewStatus: 'APPROVED',
-      title: 'Alignerr kokemuksia & palkka (2026): Henkilöllisyys | Edithsi',
+      title: 'Alignerr kokemuksia (2026): 15–120 $/h, US-ID | Edithsi',
       metaDescription:
-        'Toimiiko Alignerr Suomessa? Tarkistetut (2026-11-05) palkat ($15–120/h), Labelbox-projektit ja tärkeä Persona US-henkilökorttirajoitus.',
+        'Toimiiko Alignerr Suomessa? Tarkistettu 2026-11-05: palkat 15–120 $/h, mutta Persona hyväksyy vain yhdysvaltalaisen henkilöllisyyden.',
       h1: 'Voiko Alignerriin hakea Suomesta? Palkat, ID-sääntö & arvio',
       directAnswer:
         'Alignerr (alignerr.com) on Labelbox, Inc.:n ylläpitämä alusta, joka palkkaa asiantuntijoita kielimallien hienosäätöön, koodaus- ja etiikkatehtävien arviointiin sekä kielidatan tuottamiseen ilmoitetulla tuntipalkalla $15–120/h (etusivun merkki mainitsee $80/hr keskiarvon; tarkistettu 2026-11-05). Vaikka yleinen UKK toivottaa kansainväliset hakijat tervetulleiksi, Alignerrin virallinen Visa FAQ ilmoittaa hyväksyvänsä Persona-tunnistautumisessa vain yhdysvaltalaiset henkilöllisyystodistukset sekä US/Kanada-puhelinnumerot – tämä rajoitus suomalaisten hakijoiden on syytä tarkistaa heti alussa.',
@@ -655,9 +655,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'outlier',
       lang: 'fi',
       reviewStatus: 'APPROVED',
-      title: 'Outlier AI kokemuksia & palkka (2026): Suomi-opas | Edithsi',
+      title: 'Outlier AI kokemuksia (2026): viikkopalkka, 50+ maata | Edithsi',
       metaDescription:
-        'Miten Outlier AI toimii Suomessa? Tarkistettu (2026-11-05) opas tiistaimaksuihin (PayPal/AirTM), 50+ maan kelpoisuuteen ja Suomen verotukseen.',
+        'Miten Outlier AI toimii Suomessa? Tarkistettu 2026-11-05: Scale AI, tiistaimaksu PayPal, AirTM tai ACH, 50+ maata. Yhtä julkista tuntipalkkaa ei ole.',
       h1: 'Miten Outlier AI toimii? Viikkomaksut, testit & Suomi-opas',
       directAnswer:
         'Outlier (outlier.ai), jota ylläpitää Scale AI / Smart Ecosystems, on laaja tekoälyn koulutusalusta, jossa asiantuntijat laativat haastavia tehtäväpareja, arvostelukriteerejä ja kielimallien vertailuja koodauksen, STEM-aineiden ja yli 50 maan kielten parissa. Tarkistuspäivänä 2026-11-05 Outlier ei julkaise yhtä kiinteää tuntipalkkahaarukkaa julkisella etusivullaan (merkitty TBD, sillä palkka näytetään projektikohtaisesti ennen työn aloitusta), mutta se hyväksyy avoimesti hakijoita Suomesta ja maksaa palkkiot viikoittain tiistaisin PayPalin, AirTM:n tai pankkisiirron kautta.',
@@ -720,9 +720,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'micro1',
       lang: 'fi',
       reviewStatus: 'APPROVED',
-      title: 'micro1 kokemuksia & palkka (2026): Tekoälyopas | Edithsi',
+      title: 'micro1 kokemuksia (2026): tekoälyhaastattelu ja roolit | Edithsi',
       metaDescription:
-        'Miten micro1 toimii Suomessa? Tarkistettu (2026-11-05) opas Realm-, Cortex- ja Medical Index -ohjelmiin, tekoälyhaastatteluun ja verotukseen.',
+        'Miten micro1 toimii Suomessa? Tarkistettu 2026-11-05: tekoälyhaastattelu, Realm ja Cortex. Julkinen palkka on roolikohtainen, ei yhtä tuntiväliä.',
       h1: 'Miten micro1 toimii tekoälykouluttajille? Haastattelu & roolit',
       directAnswer:
         'micro1 (micro1.ai/experts), jota ylläpitää micro1 Inc., rekrytoi kansainvälisiä ohjelmistokehityksen, rahoituksen, terveydenhuollon, juridiikan ja akateemisen tutkimuksen asiantuntijoita tuottamaan koulutusdataa tekoälylaboratorioille (Realm, Cortex ja Medical Index). Tarkistuspäivänä 2026-11-05 micro1:n julkinen yleissivu merkitsee palkkahaarukan muodossa TBD ("Competitive compensation for expert knowledge", tarkat tuntipalkat ilmoitetaan roolikohtaisesti) ja ottaa vastaan hakemuksia myös Suomesta ja muualta Euroopasta.',
@@ -785,9 +785,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'handshake-ai',
       lang: 'fi',
       reviewStatus: 'APPROVED',
-      title: 'Handshake AI kokemuksia & palkka (2026): US-rajoitus | Edithsi',
+      title: 'Handshake AI (2026): jopa 150 $/h, vain USA | Edithsi',
       metaDescription:
-        'Kuka voi hakea Handshake AI (MOVE) -ohjelmaan? Tarkistetut (2026-11-05) palkat (jopa $150/h) ja tiukka Yhdysvaltain työlupavaatimus.',
+        'Kuka voi hakea Handshake AI:hin? Tarkistettu 2026-11-05: jopa 150 $/h, mutta vain Yhdysvalloissa asuville, joilla on kelpoinen työlupa. Suomi ei kelpaa.',
       h1: 'Kuka voi liittyä Handshake AI:hin? Palkka ($150/h) & US-raja',
       directAnswer:
         'Handshake AI (joinhandshake.com/move-program/), jota ylläpitää Handshake (Handshake AI Fellowship / MOVE Program), maksaa korkeakoulututkinnon suorittaneille jopa $17–150/h kielimallien koulutuksesta ja validoinnista (tarkistettu 2026-11-05). Ohjelma on kuitenkin tiukasti VAIN YHDYSVALLOISSA ASUVILLE (US-ONLY): osallistujan on asuttava Yhdysvalloissa ja omistettava Handshaken hyväksymä US-työlupa, joten Suomessa ja Euroopassa asuvat eivät voi osallistua.',
@@ -852,9 +852,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'mercor',
       lang: 'sv',
       reviewStatus: 'NEEDS NATIVE REVIEW',
-      title: 'Mercor omdöme & lön (2026): Guide för EU | Edithsi',
+      title: 'Mercor omdöme (2026): 35–180 $/h, är det seriöst? | Edithsi',
       metaDescription:
-        'Är Mercor seriöst i Sverige och Finland? Kontrollerade (2026-11-05) arvoden ($35–180/h), Stripe-utbetalning, AI-intervju och skatteregler.',
+        'Oberoende Mercor-omdöme för Sverige och Finland, kontrollerat 2026-11-05. Angiven lön 35–180 $/h, veckovis Stripe, AI-intervju och behörighet i EU.',
       h1: 'Är Mercor seriöst? Angivna arvoden, hur det fungerar & EU-guide (2026)',
       directAnswer:
         'Mercor (work.mercor.com) är en amerikansk talangplattform som anlitar distansspecialister för utvärdering av AI-modeller (evals), bedömningsmatriser och promptdesign i stående talangpooler med angivna arvoden på $35–180/h (Finance-roller prissätts per projekt; kontrollerat 2026-11-05). Uppdragstagare i Sverige, Finland och övriga EU/EES kan ansöka på distans, men enskilda kundprojekt varierar i tillgänglighet och garanterar aldrig fasta veckotimmar.',
@@ -917,9 +917,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'mindrift',
       lang: 'sv',
       reviewStatus: 'NEEDS NATIVE REVIEW',
-      title: 'Mindrift omdöme & lön (2026): Toloka AI-guide | Edithsi',
+      title: 'Mindrift omdöme (2026): 15–100+ $/h per uppgift | Edithsi',
       metaDescription:
-        'Hur fungerar Mindrift i Europa? Kontrollerade (2026-11-05) arvoden ($15–100+/h), Toloka AI BV utbetalningar, 90+ områden och skatteregler.',
+        'Oberoende Mindrift-omdöme (Toloka AI), kontrollerat 2026-11-05. Uppgiftsarvode 15–100+ $/h, utbetalning varannan vecka, 90+ områden och EU-behörighet.',
       h1: 'Hur fungerar Mindrift? Angivna arvoden ($15–100+/h) & uppdrag',
       directAnswer:
         'Mindrift (mindrift.ai) drivs av Toloka AI BV och anlitar skribenter samt ämnesspecialister inom 90+ områden för att skriva promptar, utvärdera AI-svar och redigera text med angivna arvoden på $15–100+/h (kontrollerat 2026-11-05). Plattformen är öppen för distansarbetare i Sverige, Finland och EU/EES på över 20 språk, men medicinlinjen (Medicine) kräver amerikansk läkarlegitimation.',
@@ -982,9 +982,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'alignerr',
       lang: 'sv',
       reviewStatus: 'NEEDS NATIVE REVIEW',
-      title: 'Alignerr omdöme & lön (2026): ID-krav i EU | Edithsi',
+      title: 'Alignerr omdöme (2026): 15–120 $/h och US-ID | Edithsi',
       metaDescription:
-        'Är Alignerr öppet i Europa? Kontrollerade (2026-11-05) arvoden ($15–120/h), Labelbox-projekt och viktig varning om amerikanskt ID i Persona.',
+        'Oberoende Alignerr-omdöme (Labelbox), kontrollerat 2026-11-05. Rollkort på 15–120 $/h, och den officiella regeln att Persona bara tar emot amerikansk ID.',
       h1: 'Är Alignerr öppet i Europa? Arvoden, ID-regler & granskning',
       directAnswer:
         'Alignerr (alignerr.com), som drivs av Labelbox, Inc., anlitar specialister för att kalibrera generativa AI-modeller, bedöma kod och etik samt skapa språkdata med angivna arvoden på $15–120/h (startsidans märke anger $80/hr i snitt; kontrollerat 2026-11-05). Trots att den allmänna FAQ-sidan välkomnar globala sökande anger Alignerrs officiella Visa FAQ att Persona-verifieringen endast godkänner amerikanska ID-handlingar och telefonnummer från USA/Kanada – en avgörande begränsning för sökande i Europa.',
@@ -1047,9 +1047,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'outlier',
       lang: 'sv',
       reviewStatus: 'NEEDS NATIVE REVIEW',
-      title: 'Outlier AI omdöme & lön (2026): EU-guide | Edithsi',
+      title: 'Outlier AI omdöme (2026): veckolön, 50+ länder | Edithsi',
       metaDescription:
-        'Hur fungerar Outlier AI i Sverige och Finland? Kontrollerad (2026-11-05) guide till tisdagsutbetalningar via PayPal/AirTM och skatt.',
+        'Oberoende Outlier-omdöme, kontrollerat 2026-11-05. Tisdagsutbetalning via PayPal, AirTM eller ACH i 50+ länder, även Sverige och Finland. Ingen fast timlön.',
       h1: 'Hur fungerar Outlier AI? Veckolön, tester & fakta för Europa',
       directAnswer:
         'Outlier (outlier.ai), som drivs av Scale AI / Smart Ecosystems, är en stor plattform för AI-träning där specialister skriver utmanande uppgifter, bedömningsmatriser och rangordnar LLM-svar inom kodning, STEM och språk i 50+ länder. Per 2026-11-05 anger Outliers publika översikt inget fast timspann (markerat TBD per projekt och land), men plattformen accepterar sökande i Sverige, Finland och övriga Europa med veckovisa tisdagsutbetalningar via PayPal, AirTM eller ACH.',
@@ -1112,9 +1112,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'micro1',
       lang: 'sv',
       reviewStatus: 'NEEDS NATIVE REVIEW',
-      title: 'micro1 omdöme & lön (2026): AI-tränarguide | Edithsi',
+      title: 'micro1 omdöme (2026): AI-intervju och expertroller | Edithsi',
       metaDescription:
-        'Hur fungerar micro1 för AI-tränare i Europa? Kontrollerad (2026-11-05) guide till Realm, Cortex, Medical Index, AI-intervju och skatt.',
+        'Oberoende micro1-omdöme för Europa, kontrollerat 2026-11-05. AI-intervju, Realm och Cortex. Publik lön sätts per roll, inte som ett enda timspann.',
       h1: 'Hur fungerar micro1 för AI-tränare? AI-intervju & roller',
       directAnswer:
         'micro1 (micro1.ai/experts), som drivs av micro1 Inc., rekryterar globala specialister inom mjukvaruutveckling, finans, sjukvård, juridik och akademisk forskning för att generera träningsdata åt ledande AI-labb (Realm, Cortex och Medical Index). Per 2026-11-05 anges arvodet som TBD på den publika översiktssidan ("Competitive compensation for expert knowledge", med rollspecifika arvoden på enskilda annonser) och plattformen är öppen för sökande i Sverige, Finland och övriga Europa.',
@@ -1177,9 +1177,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'handshake-ai',
       lang: 'sv',
       reviewStatus: 'NEEDS NATIVE REVIEW',
-      title: 'Handshake AI omdöme & lön (2026): Endast USA | Edithsi',
+      title: 'Handshake AI omdöme (2026): upp till 150 $/h, bara USA | Edithsi',
       metaDescription:
-        'Vem kan gå med i Handshake AI (MOVE Program)? Kontrollerade (2026-11-05) arvoden (upp till $150/h) och strikt krav på arbetstillstånd i USA.',
+        'Oberoende Handshake AI-omdöme, kontrollerat 2026-11-05. Upp till 150 $/h, men bara för den som bor i USA med giltigt arbetstillstånd. Europa är inte öppet.',
       h1: 'Vem kan gå med i Handshake AI? Arvode ($150/h) & USA-regel',
       directAnswer:
         'Handshake AI (joinhandshake.com/move-program/), som drivs av Handshake (Handshake AI Fellowship / MOVE Program), betalar akademiker upp till $17–150/h för LLM-träning och modellvalidering (kontrollerat 2026-11-05). Programmet är dock strikt ENDAST FÖR USA (US-ONLY): du måste vara fysiskt bosatt i USA med giltigt amerikanskt arbetstillstånd som stöds av Handshake, vilket innebär att bosatta i Sverige, Finland och övriga Europa inte kan delta.',
@@ -1244,9 +1244,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'mercor',
       lang: 'de',
       reviewStatus: 'NEEDS NATIVE REVIEW',
-      title: 'Mercor Erfahrungen & Vergütung (2026): EU-Guide | Edithsi',
+      title: 'Mercor Erfahrungen (2026): 35–180 $/h, seriös? | Edithsi',
       metaDescription:
-        'Ist Mercor seriös in Deutschland, Österreich und Finnland? Geprüfte (2026-11-05) Stundensätze ($35–180/h), Stripe-Auszahlung & Steuer-Hinweise.',
+        'Unabhängiger Mercor-Überblick für Europa, geprüft am 2026-11-05. Ausgeschriebene Sätze 35–180 $/h, wöchentliche Stripe-Zahlung, KI-Interview und EU-Zugang.',
       h1: 'Ist Mercor seriös? Stundensätze, Ablauf & EU-Leitfaden (2026)',
       directAnswer:
         'Mercor (work.mercor.com) ist eine US-amerikanische Expertenplattform, die Remote-Fachkräfte für die Evaluierung von KI-Modellen (Evals), Rubrik-Bewertungen und Prompt-Engineering in festen Talentpools zu ausgeschriebenen Stundensätzen von $35–180/h engagiert (Finance-Sätze projektbezogen; geprüft am 2026-11-05). Selbstständige in Deutschland, Österreich, der Schweiz, Finnland und der gesamten EU/EWR können sich remote bewerben, wobei einzelne Kundenprojekte eigene Länderanforderungen haben und keine festen Wochenstunden garantieren.',
@@ -1309,9 +1309,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'mindrift',
       lang: 'de',
       reviewStatus: 'NEEDS NATIVE REVIEW',
-      title: 'Mindrift Erfahrungen & Vergütung (2026): Guide | Edithsi',
+      title: 'Mindrift Erfahrungen (2026): 15–100+ $/h pro Aufgabe | Edithsi',
       metaDescription:
-        'Wie funktioniert Mindrift in Europa? Geprüfte (2026-11-05) Sätze ($15–100+/h), Toloka AI BV Aufgabenvergütung, 90+ Fachgebiete & Steuern.',
+        'Unabhängiger Mindrift-Überblick (Toloka AI), geprüft am 2026-11-05. Aufgabenhonorar 15–100+ $/h, zweiwöchentliche Zahlung, 90+ Fächer und EU-Zugang.',
       h1: 'Wie funktioniert Mindrift? Vergütung ($15–100+/h) & Aufgaben',
       directAnswer:
         'Mindrift (mindrift.ai) wird von der Toloka AI BV betrieben und engagiert Autoren sowie Fachexperten aus über 90 Disziplinen für Prompt-Erstellung, KI-Antwortbewertung und Textredaktion zu ausgeschriebenen Sätzen von $15–100+/h (geprüft am 2026-11-05). Die Plattform steht Remote-Auftragnehmern in Deutschland, Finnland und der EU/EWR in über 20 Sprachen offen, wobei der Fachbereich Medizin (Medicine) ausdrücklich in den USA zugelassene Ärzte voraussetzt.',
@@ -1374,9 +1374,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'alignerr',
       lang: 'de',
       reviewStatus: 'NEEDS NATIVE REVIEW',
-      title: 'Alignerr Erfahrungen & Vergütung (2026): ID-Regel | Edithsi',
+      title: 'Alignerr Erfahrungen (2026): 15–120 $/h und US-Ausweis | Edithsi',
       metaDescription:
-        'Ist Alignerr in Europa nutzbar? Geprüfte (2026-11-05) Sätze ($15–120/h), Labelbox-Projekte und wichtiger Hinweis zur US-ID-Pflicht bei Persona.',
+        'Unabhängiger Alignerr-Überblick (Labelbox), geprüft am 2026-11-05. Rollenkarten 15–120 $/h und die offizielle Regel, dass Persona nur US-Ausweise akzeptiert.',
       h1: 'Ist Alignerr offen in Europa? Vergütung, ID-Regeln & Test',
       directAnswer:
         'Alignerr (alignerr.com), betrieben von Labelbox, Inc., engagiert Remote-Spezialisten für das Alignment generativer KI-Modelle, Coding- und Ethik-Bewertungen sowie Sprachdatensätze zu ausgeschriebenen Sätzen von $15–120/h (Startseiten-Badge nennt $80/hr Durchschnitt; geprüft am 2026-11-05). Obwohl die allgemeine FAQ internationale Bewerber einlädt, besagt die offizielle Visa-FAQ von Alignerr, dass bei der Persona-Identitätsprüfung nur US-Ausweise/Arbeitserlaubnisse und US-/Kanada-Telefonnummern akzeptiert werden – ein entscheidender Punkt für europäische Bewerber.',
@@ -1439,9 +1439,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'outlier',
       lang: 'de',
       reviewStatus: 'NEEDS NATIVE REVIEW',
-      title: 'Outlier AI Erfahrungen & Vergütung (2026): Guide | Edithsi',
+      title: 'Outlier Erfahrungen (2026): Wochenlohn, 50+ Länder | Edithsi',
       metaDescription:
-        'Wie funktioniert Outlier AI in Deutschland und Finnland? Geprüfter (2026-11-05) Guide zu Dienstags-Auszahlungen (PayPal/AirTM) und Steuern.',
+        'Unabhängiger Outlier-Überblick, geprüft am 2026-11-05. Scale AI zahlt dienstags per PayPal, AirTM oder ACH in 50+ Ländern, auch in der EU. Kein fester Stundensatz.',
       h1: 'Wie funktioniert Outlier AI? Auszahlung, Tests & EU-Fakten',
       directAnswer:
         'Outlier (outlier.ai), betrieben von Scale AI / Smart Ecosystems, ist eine große Remote-Plattform für KI-Training, auf der Experten komplexe Aufgaben erstellen, Bewertungsrubriken entwerfen und LLM-Antworten in Coding, MINT (STEM) und über 50 Sprachregionen bewerten. Stand 2026-11-05 nennt Outlier auf der öffentlichen Übersichtsseite keine pauschale Stundensatzspanne (TBD je nach Projekt und Standort), akzeptiert aber Bewerber aus über 50 Ländern – inklusive Deutschland und Finnland – und zahlt wöchentlich dienstags per PayPal, AirTM oder ACH aus.',
@@ -1504,9 +1504,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'micro1',
       lang: 'de',
       reviewStatus: 'NEEDS NATIVE REVIEW',
-      title: 'micro1 Erfahrungen & Vergütung (2026): KI-Guide | Edithsi',
+      title: 'micro1 Erfahrungen (2026): KI-Interview und Rollen | Edithsi',
       metaDescription:
-        'Wie funktioniert micro1 für KI-Trainer in Europa? Geprüfter (2026-11-05) Guide zu Realm, Cortex, Medical Index, KI-Interview und Steuern.',
+        'Unabhängiger micro1-Überblick für Europa, geprüft am 2026-11-05. KI-Interview, Realm und Cortex. Öffentliche Honorare stehen pro Rolle, nicht als eine Spanne.',
       h1: 'Wie funktioniert micro1 für KI-Trainer? KI-Interview & Rollen',
       directAnswer:
         'micro1 (micro1.ai/experts), betrieben von der micro1 Inc., rekrutiert weltweit Fachexperten aus Software Engineering, Finanzen, Gesundheitswesen, Recht und akademischer Forschung zur Erstellung von Trainingsdaten für führende KI-Labore (Realm, Cortex und Medical Index). Stand 2026-11-05 ist die Vergütung auf der öffentlichen Übersichtsseite als TBD markiert („Competitive compensation for expert knowledge“, konkrete Sätze stehen in den einzelnen Stellenausschreibungen) und Bewerber aus Deutschland, Finnland und ganz Europa können sich remote bewerben.',
@@ -1569,9 +1569,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'handshake-ai',
       lang: 'de',
       reviewStatus: 'NEEDS NATIVE REVIEW',
-      title: 'Handshake AI Erfahrungen & Vergütung (2026): US-Only | Edithsi',
+      title: 'Handshake AI (2026): bis 150 $/h, nur USA | Edithsi',
       metaDescription:
-        'Wer kann am Handshake AI (MOVE Program) teilnehmen? Geprüfte (2026-11-05) Sätze (bis $150/h) und strikte US-Arbeitserlaubnis-Pflicht.',
+        'Unabhängiger Handshake-AI-Überblick, geprüft am 2026-11-05. Bis 150 $/h, aber nur mit Wohnsitz in den USA und gültiger Arbeitserlaubnis. Europa ist ausgeschlossen.',
       h1: 'Wer kann zu Handshake AI? Vergütung (bis $150/h) & US-Regel',
       directAnswer:
         'Handshake AI (joinhandshake.com/move-program/), betrieben von Handshake (Handshake AI Fellowship / MOVE Program), zahlt Hochschulabsolventen bis zu $17–150/h für akademisches und fachliches LLM-Training sowie Modellvalidierung (geprüft am 2026-11-05). Das Programm ist jedoch strikt US-ONLY: Sie müssen Ihren physischen Wohnsitz in den USA haben und über eine von Handshake unterstützte US-Arbeitserlaubnis verfügen – Einwohner in Deutschland, Finnland und Europa sind ausgeschlossen.',
@@ -1636,9 +1636,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'mercor',
       lang: 'fr',
       reviewStatus: 'NEEDS NATIVE REVIEW',
-      title: 'Avis Mercor & rémunération (2026) : guide UE | Edithsi',
+      title: 'Avis Mercor (2026) : 35–180 $/h, est-ce fiable ? | Edithsi',
       metaDescription:
-        'Mercor est-il fiable en France et en Finlande ? Tarifs vérifiés le 2026-11-05 ($35–180/h), paiement Stripe, entretien IA et fiscalité URSSAF.',
+        'Avis indépendant sur Mercor pour l’Europe, vérifié le 2026-11-05. Tarifs affichés 35–180 $/h, paiement Stripe hebdomadaire, entretien IA et accès depuis l’UE.',
       h1: 'Mercor est-il fiable ? Tarifs, fonctionnement et guide UE (2026)',
       directAnswer:
         'Mercor (work.mercor.com) est une plateforme américaine qui recrute des spécialistes à distance pour l’évaluation de modèles d’IA (evals), la notation selon des grilles et le prompt engineering, au sein de viviers permanents affichant $35–180/h (tarif Finance fixé par projet ; vérifié le 2026-11-05). Les indépendants en France, en Finlande et dans toute l’UE/EEE peuvent postuler à distance, mais chaque projet client a ses propres critères géographiques et aucun volume horaire hebdomadaire n’est garanti.',
@@ -1701,9 +1701,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'mindrift',
       lang: 'fr',
       reviewStatus: 'NEEDS NATIVE REVIEW',
-      title: 'Avis Mindrift & rémunération (2026) : guide | Edithsi',
+      title: 'Avis Mindrift (2026) : 15–100+ $/h à la tâche | Edithsi',
       metaDescription:
-        'Comment fonctionne Mindrift en Europe ? Tarifs vérifiés le 2026-11-05 ($15–100+/h), paiement par tâche Toloka AI BV, 90+ domaines et impôts.',
+        'Avis indépendant sur Mindrift (Toloka AI), vérifié le 2026-11-05. Paiement à la tâche 15–100+ $/h, versement bimensuel, 90+ domaines et accès depuis l’Europe.',
       h1: 'Comment fonctionne Mindrift ? Rémunération ($15–100+/h) et tâches',
       directAnswer:
         'Mindrift (mindrift.ai), exploité par Toloka AI BV, recrute des rédacteurs et des experts de plus de 90 domaines pour écrire des prompts, évaluer des réponses d’IA et les réviser, avec des tarifs affichés de $15–100+/h (vérifié le 2026-11-05). La plateforme est ouverte aux indépendants en France, en Finlande et dans l’UE/EEE dans plus de 20 langues, mais le parcours Médecine exige explicitement des médecins diplômés et autorisés aux États-Unis.',
@@ -1766,9 +1766,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'alignerr',
       lang: 'fr',
       reviewStatus: 'NEEDS NATIVE REVIEW',
-      title: 'Avis Alignerr & rémunération (2026) : règle ID | Edithsi',
+      title: 'Avis Alignerr (2026) : 15–120 $/h et pièce US | Edithsi',
       metaDescription:
-        'Alignerr est-il accessible en Europe ? Tarifs vérifiés le 2026-11-05 ($15–120/h), projets Labelbox et mise en garde sur la pièce d’identité US.',
+        'Avis indépendant sur Alignerr (Labelbox), vérifié le 2026-11-05. Fiches à 15–120 $/h et règle officielle : Persona n’accepte que des pièces d’identité américaines.',
       h1: 'Alignerr est-il ouvert en Europe ? Tarifs, règles d’ID et tests',
       directAnswer:
         'Alignerr (alignerr.com), exploité par Labelbox, Inc., recrute des spécialistes à distance pour l’alignement de modèles d’IA générative, l’évaluation de code et d’éthique et la création de jeux de données vocales, avec des tarifs affichés de $15–120/h (le badge de la page d’accueil cite $80/h en moyenne ; vérifié le 2026-11-05). Si la FAQ générale accueille les candidats internationaux, la FAQ Visa officielle indique que la vérification d’identité Persona n’accepte que des pièces américaines et des numéros de téléphone US/Canada — un point décisif pour les candidats européens.',
@@ -1831,9 +1831,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'outlier',
       lang: 'fr',
       reviewStatus: 'NEEDS NATIVE REVIEW',
-      title: 'Avis Outlier & paiement (2026) : guide Europe | Edithsi',
+      title: 'Avis Outlier (2026) : paie hebdo, 50+ pays | Edithsi',
       metaDescription:
-        'Outlier est-il fiable en France ? Vérifié le 2026-11-05 : Scale AI, paiements hebdomadaires le mardi (PayPal, AirTM, ACH), tests et 50+ pays.',
+        'Avis indépendant sur Outlier, vérifié le 2026-11-05. Scale AI paie le mardi via PayPal, AirTM ou ACH dans 50+ pays, dont l’UE. Pas de tarif horaire public unique.',
       h1: 'Outlier est-il fiable ? Paiement hebdomadaire, tâches et tests',
       directAnswer:
         'Outlier (outlier.ai), lié à Scale AI / Smart Ecosystems, paie des contributeurs pour rédiger des paires question/réponse exigeantes, créer des grilles de notation et classer des réponses de LLM ; le tarif est affiché projet par projet avant de commencer (fourchette publique : TBD ; vérifié le 2026-11-05). La plateforme accepte les candidats de plus de 50 pays, dont la France et la Finlande, avec une pièce d’identité officielle et un numéro de mobile du pays de résidence, et paie chaque mardi via PayPal, AirTM ou virement ACH.',
@@ -1896,9 +1896,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'micro1',
       lang: 'fr',
       reviewStatus: 'NEEDS NATIVE REVIEW',
-      title: 'Avis micro1 & missions experts (2026) : guide | Edithsi',
+      title: 'Avis micro1 (2026) : entretien IA et rôles experts | Edithsi',
       metaDescription:
-        'Comment fonctionne micro1 pour les experts européens ? Vérifié le 2026-11-05 : entretien IA, domaines (code, finance, santé, droit) et impôts.',
+        'Avis indépendant sur micro1 pour l’Europe, vérifié le 2026-11-05. Entretien IA, Realm et Cortex. Le tarif public est fixé par rôle, pas en une seule fourchette.',
       h1: 'Comment fonctionne micro1 ? Entretien IA, domaines et tarifs',
       directAnswer:
         'micro1 (micro1.ai/experts), opéré par micro1 Inc., recrute des experts pour produire des données humaines destinées aux laboratoires d’IA de pointe, construire des environnements d’apprentissage par renforcement et mener des évaluations d’agents ; les tarifs sont publiés offre par offre (fourchette publique : TBD ; vérifié le 2026-11-05). La communauté est mondiale et à distance, y compris pour la France et la Finlande, mais les restrictions géographiques par projet sont TBD sur la page publique.',
@@ -1961,9 +1961,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'handshake-ai',
       lang: 'fr',
       reviewStatus: 'NEEDS NATIVE REVIEW',
-      title: 'Handshake AI (2026) : réservé aux États-Unis ? | Edithsi',
+      title: 'Handshake AI (2026) : jusqu’à 150 $/h, réservé aux USA | Edithsi',
       metaDescription:
-        'Peut-on rejoindre Handshake AI depuis la France ou la Finlande ? Vérifié le 2026-11-05 : programme réservé aux résidents US, tarifs $17–150/h.',
+        'Avis indépendant sur Handshake AI, vérifié le 2026-11-05. Jusqu’à 150 $/h, seulement pour les résidents aux États-Unis. L’Europe est exclue.',
       h1: 'Peut-on rejoindre Handshake AI depuis l’Europe ? Règles et tarifs',
       directAnswer:
         'Handshake AI (joinhandshake.com/move-program/), le programme Fellowship/MOVE de Handshake, rémunère des titulaires de diplômes (Bac+2 à postdoctorat) pour l’entraînement et la validation de LLM, avec des tarifs allant jusqu’à $17–150/h selon le parcours (vérifié le 2026-11-05). Le programme est réservé aux personnes basées aux États-Unis disposant d’une autorisation de travail prise en charge par Handshake : il n’est donc pas ouvert aux résidents de France, de Finlande ou d’Europe.',
@@ -2028,9 +2028,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'mercor',
       lang: 'es',
       reviewStatus: 'NEEDS NATIVE REVIEW',
-      title: 'Opiniones de Mercor y pagos (2026): guía UE | Edithsi',
+      title: 'Opinión Mercor (2026): 35–180 $/h, ¿es fiable? | Edithsi',
       metaDescription:
-        '¿Es Mercor fiable en España y Finlandia? Tarifas verificadas el 2026-11-05 ($35–180/h), pagos por Stripe, entrevista con IA e impuestos de autónomo.',
+        'Opinión independiente de Mercor para Europa, verificada el 2026-11-05. Tarifas de 35–180 $/h, pago semanal por Stripe y acceso desde la UE.',
       h1: '¿Es Mercor fiable? Tarifas, funcionamiento y guía UE (2026)',
       directAnswer:
         'Mercor (work.mercor.com) es una plataforma estadounidense que contrata especialistas en remoto para evaluar modelos de IA (evals), calificar respuestas con rúbricas y hacer prompt engineering en bolsas de talento permanentes con tarifas publicadas de $35–180/h (Finanzas: tarifa fijada por proyecto; verificado el 2026-11-05). Los profesionales independientes de España, Finlandia y toda la UE/EEE pueden postularse en remoto, aunque cada proyecto de cliente tiene sus propios requisitos geográficos y nunca se garantizan horas semanales.',
@@ -2093,9 +2093,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'mindrift',
       lang: 'es',
       reviewStatus: 'NEEDS NATIVE REVIEW',
-      title: 'Opiniones de Mindrift y pagos (2026): guía | Edithsi',
+      title: 'Opinión Mindrift (2026): 15–100+ $/h por tarea | Edithsi',
       metaDescription:
-        '¿Cómo funciona Mindrift en Europa? Tarifas verificadas el 2026-11-05 ($15–100+/h), pago por tarea de Toloka AI BV, 90+ áreas e impuestos.',
+        'Opinión independiente de Mindrift (Toloka AI), verificada el 2026-11-05. Pago por tarea de 15–100+ $/h, cobro quincenal, más de 90 áreas y acceso desde Europa.',
       h1: '¿Cómo funciona Mindrift? Pagos ($15–100+/h) y tareas',
       directAnswer:
         'Mindrift (mindrift.ai), gestionada por Toloka AI BV, contrata redactores y expertos de más de 90 áreas para escribir prompts, evaluar respuestas de IA y editarlas, con tarifas publicadas de $15–100+/h (verificado el 2026-11-05). Está abierta a independientes en España, Finlandia y la UE/EEE en más de 20 idiomas, aunque el itinerario de Medicina exige expresamente médicos con licencia en EE. UU.',
@@ -2158,9 +2158,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'alignerr',
       lang: 'es',
       reviewStatus: 'NEEDS NATIVE REVIEW',
-      title: 'Opiniones de Alignerr y pagos (2026): regla ID | Edithsi',
+      title: 'Opinión Alignerr (2026): 15–120 $/h e ID de EE. UU. | Edithsi',
       metaDescription:
-        '¿Se puede usar Alignerr en Europa? Tarifas verificadas el 2026-11-05 ($15–120/h), proyectos de Labelbox y aviso sobre el documento de identidad de EE. UU.',
+        'Opinión independiente de Alignerr (Labelbox), verificada el 2026-11-05. Fichas de 15–120 $/h. Persona solo acepta documentos de EE. UU.',
       h1: '¿Está Alignerr abierta en Europa? Tarifas, reglas de ID y pruebas',
       directAnswer:
         'Alignerr (alignerr.com), gestionada por Labelbox, Inc., contrata especialistas en remoto para alinear modelos de IA generativa, evaluar código y ética y crear conjuntos de datos de voz, con tarifas publicadas de $15–120/h (la insignia de la portada cita $80/h de media; verificado el 2026-11-05). Aunque sus preguntas frecuentes generales invitan a candidatos internacionales, la FAQ oficial de visados indica que la verificación de identidad con Persona solo admite documentos de EE. UU. y teléfonos de EE. UU./Canadá, algo decisivo para candidatos europeos.',
@@ -2223,9 +2223,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'outlier',
       lang: 'es',
       reviewStatus: 'NEEDS NATIVE REVIEW',
-      title: 'Opinión Outlier y pagos (2026): guía Europa | Edithsi',
+      title: 'Opinión Outlier (2026): pago semanal, 50+ países | Edithsi',
       metaDescription:
-        '¿Es fiable Outlier en España y Europa? Verificado el 2026-11-05: Scale AI, pagos semanales los martes (PayPal, AirTM, ACH), pruebas y más de 50 países.',
+        'Opinión independiente de Outlier, verificada el 2026-11-05. Pago los martes por PayPal, AirTM o ACH en más de 50 países. No hay una tarifa horaria única.',
       h1: '¿Es fiable Outlier? Pagos semanales, tareas y pruebas de acceso',
       directAnswer:
         'Outlier (outlier.ai), vinculado a Scale AI / Smart Ecosystems, remunera a colaboradores por redactar pares de preguntas y respuestas complejas, diseñar matrices de evaluación y puntuar respuestas de LLM; la tarifa se detalla proyecto a proyecto antes de empezar (rango público: TBD; verificado el 2026-11-05). La plataforma acepta candidatos de más de 50 países, incluidos España y Finlandia, con documento de identidad y móvil local, y paga cada martes mediante PayPal, AirTM o transferencia ACH.',
@@ -2288,9 +2288,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'micro1',
       lang: 'es',
       reviewStatus: 'NEEDS NATIVE REVIEW',
-      title: 'Opinión micro1 y proyectos de IA (2026): guía | Edithsi',
+      title: 'Opinión micro1 (2026): entrevista de IA y roles | Edithsi',
       metaDescription:
-        '¿Cómo funciona micro1 para especialistas europeos? Verificado el 2026-11-05: entrevista con IA, áreas (código, finanzas, medicina, derecho) e impuestos.',
+        'Opinión independiente de micro1 para Europa, verificada el 2026-11-05. Entrevista de IA, Realm y Cortex. La tarifa pública es por rol, no un único rango horario.',
       h1: '¿Cómo funciona micro1? Entrevista con IA, áreas y condiciones',
       directAnswer:
         'micro1 (micro1.ai/experts), operado por micro1 Inc., selecciona especialistas para generar datos de alta calidad destinados a laboratorios líderes de IA, diseñar entornos de aprendizaje por refuerzo y evaluar agentes autónomos; las tarifas se indican por vacante (rango público: TBD; verificado el 2026-11-05). La comunidad es global y remota, cubriendo España y Finlandia, aunque los requisitos específicos por proyecto figuran como TBD en su web pública.',
@@ -2353,9 +2353,9 @@ const PLATFORM_CONTENT: Record<Lang, Record<PlatformSlug, PlatformPageContent>> 
       slug: 'handshake-ai',
       lang: 'es',
       reviewStatus: 'NEEDS NATIVE REVIEW',
-      title: 'Handshake AI (2026): ¿solo para EE. UU.? | Edithsi',
+      title: 'Handshake AI (2026): hasta 150 $/h, solo EE. UU. | Edithsi',
       metaDescription:
-        '¿Se puede trabajar en Handshake AI desde España o Finlandia? Verificado el 2026-11-05: programa exclusivo para residentes en EE. UU., tarifas $17–150/h.',
+        'Opinión independiente de Handshake AI, verificada el 2026-11-05. Hasta 150 $/h, solo con residencia en EE. UU. y autorización de trabajo. Europa no es elegible.',
       h1: '¿Se puede acceder a Handshake AI desde Europa? Reglas y tarifas',
       directAnswer:
         'Handshake AI (joinhandshake.com/move-program/), el programa MOVE/Fellowship de Handshake, contrata a graduados (de FP superior a doctorado) para entrenamiento y validación de modelos de IA con tarifas de hasta $17–150/h según la disciplina (verificado el 2026-11-05). Sin embargo, el programa exige expresamente residir en Estados Unidos y poseer autorización de trabajo admitida por Handshake, por lo que no está disponible para residentes en España, Finlandia ni el resto de Europa.',

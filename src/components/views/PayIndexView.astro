@@ -4,12 +4,16 @@ import FaqList from '../FaqList.astro';
 import AuthorBox from '../AuthorBox.astro';
 import SponsoredSlot from '../SponsoredSlot.astro';
 import HubLinks from '../HubLinks.astro';
+import QuickFacts from '../QuickFacts.astro';
+import { getPayIndexQuickFacts } from '../../data/quickFacts';
 import payIndex from '../../data/pay-index/2026-11.json';
 import rolesRaw from '../../data/roles.json';
 import { SITE_URL, CHECKED_ON, buildGoUrl, buildMicro1GoUrl } from '../../config';
 import { getPayIndexPageContent } from '../../data/hubPagesContent';
 import { getComparePageContent } from '../../data/platformContent';
 import {
+  AUDIENCE_SLUGS,
+  PLATFORM_SLUGS,
   getDictionary,
   getPagePath,
   getPlatformPath,
@@ -27,6 +31,41 @@ const { lang } = Astro.props;
 const t = getDictionary(lang);
 const content = getPayIndexPageContent(lang);
 const compare = getComparePageContent(lang);
+const quickFacts = getPayIndexQuickFacts(lang);
+
+const RELATED_LABELS: Record<Lang, { finnish: string }> = {
+  en: { finnish: 'Finnish edition' },
+  fi: { finnish: 'Suomi' },
+  sv: { finnish: 'Suomeksi' },
+  de: { finnish: 'Finnische Ausgabe' },
+  fr: { finnish: 'Édition finnoise' },
+  es: { finnish: 'Edición en finés' },
+};
+const alsoLinks = [
+  ...AUDIENCE_SLUGS.map((aud) => ({
+    href: getAudiencePath(lang, aud),
+    label: t.audiences[aud].label,
+  })),
+  ...PLATFORM_SLUGS.map((platformSlug) => ({
+    href: getPlatformPath(lang, platformSlug),
+    label: platformsName(platformSlug),
+  })),
+  ...(lang === 'fi'
+    ? []
+    : [{ href: getPagePath('fi', 'home'), label: RELATED_LABELS[lang].finnish }]),
+];
+
+function platformsName(platformSlug: PlatformSlug): string {
+  const names: Record<PlatformSlug, string> = {
+    mercor: 'Mercor',
+    mindrift: 'Mindrift',
+    alignerr: 'Alignerr',
+    outlier: 'Outlier',
+    micro1: 'micro1',
+    'handshake-ai': 'Handshake AI',
+  };
+  return names[platformSlug];
+}
 
 const breadcrumbs = [
   { name: t.nav.home, url: getPagePath(lang, 'home') },
@@ -149,6 +188,8 @@ const ui = UI_LABELS[lang];
       <div class="direct-answer-box">
         <p class="direct-answer-box__text">{content.directAnswer}</p>
       </div>
+
+      <QuickFacts facts={quickFacts} links={alsoLinks} />
 
       <SponsoredSlot lang={lang} placement="pay-index" />
 
@@ -314,7 +355,15 @@ const ui = UI_LABELS[lang];
 
   <section class="section section--compact" aria-labelledby="pay-index-related">
     <div class="container">
-      <HubLinks lang={lang} headingId="pay-index-related" guides dataHubs omit="pay-index" />
+      <HubLinks
+        lang={lang}
+        headingId="pay-index-related"
+        guides
+        platforms
+        professions
+        dataHubs
+        omit="pay-index"
+      />
     </div>
   </section>
 </BaseLayout>

@@ -1,49 +1,69 @@
 # Edithsi
 
-> Edithsi is an independent, six-language guide and pay index for credentialed professionals in Finland and Europe comparing remote AI-training work across Mercor, micro1, Outlier, Alignerr, Handshake AI, and Mindrift.
+> Edithsi is an independent, six-language guide and pay index for credentialed professionals in Finland and Europe comparing remote AI-training work on Mercor, micro1, Outlier, Alignerr, Handshake AI, and Mindrift.
 
-- Canonical Site: https://edithsi.com
-- Languages: English (`/`), Finnish (`/fi/`), Swedish (`/sv/`), German (`/de/`), French (`/fr/`), Spanish (`/es/`)
-- Data Verification Date: 2026-11-05
-- Independence & Referral Disclosure: Edithsi is independent and not affiliated with, endorsed, or sponsored by Mercor or any listed platform. Apply links to Mercor contain my referral code (`02e0c12a-d634-4738-9686-04f28f31f52b`); links to micro1, Outlier, Alignerr, Handshake AI, and Mindrift use plain official URLs with no referral fee.
+Edithsi is one site, operated by Anso Chacko in Helsinki. It is not affiliated with, endorsed by, or sponsored by Mercor or any platform it reviews. Figures are gross posted ranges from official public listings, checked on 2026-11-05. Hours and projects are never guaranteed. Where a platform does not publish a number, Edithsi marks the rate TBD instead of guessing.
 
-## Original Data & Reference Hubs
+- Canonical site: https://edithsi.com
+- Languages: English (https://edithsi.com/), Finnish (https://edithsi.com/fi/), Swedish (https://edithsi.com/sv/), German (https://edithsi.com/de/), French (https://edithsi.com/fr/), Spanish (https://edithsi.com/es/)
+- Checked: 2026-11-05
+- Licence for the pay dataset: CC BY 4.0
+- Referral disclosure: Mercor apply links use referral code `02e0c12a-d634-4738-9686-04f28f31f52b`. micro1 links use a separate disclosed referral code. Outlier, Alignerr, Handshake AI, and Mindrift use plain official URLs with no referral fee.
 
-- [Edithsi AI Work Pay Index (2026-11)](https://edithsi.com/pay-index/): Posted hourly rate ranges ($15–180/h USD) by domain and platform, compiled strictly from official public listings with downloadable CSV.
-- [Download Pay Index CSV (2026-11)](https://edithsi.com/data/edithsi-ai-work-pay-index-2026-11.csv): Machine-readable CC BY 4.0 CSV dataset.
-- [Compare AI-Training Platforms](https://edithsi.com/compare/): Side-by-side comparison of Mercor, Mindrift, Alignerr, Outlier, micro1, and Handshake AI.
-- [State of AI-Training Work in Finland & Europe (Survey & Methodology)](https://edithsi.com/survey/): Anonymous contractor survey methodology and tracking metrics.
-- [AI-Training Glossary](https://edithsi.com/glossary/): Plain-language definitions of RLHF, rubrics, evals, standing pools, SFT, calibration tasks, and referral caps.
-- [Open Roles Directory](https://edithsi.com/roles/): Filterable directory of verified AI-training roles by profession and pay range.
+## Facts worth quoting
 
-## Platform Profiles
+- Posted contractor rates across the six platforms span $15–180/h USD in the 2026-11 Pay Index. Medicine reaches $180/h on Mercor. Software reaches about $150/h. Language work is about $25–50/h. These are gross posted ranges, not take-home pay and not guaranteed hours.
+- Mercor (https://edithsi.com/platforms/mercor/): $35–180/h posted across standing pools. Weekly USD via Stripe. Open to Finland, the EU/EEA, the UK, the US, and Canada. Some client projects still require a US licence.
+- Outlier (https://edithsi.com/platforms/outlier/): operated by Scale AI. Weekly Tuesday payouts via PayPal, AirTM, or ACH. Open in 50+ countries, including Finland and the EU, with a local government ID. No single public hourly range; the rate is shown per project. Swedish edition: https://edithsi.com/sv/platforms/outlier/
+- Mindrift (https://edithsi.com/platforms/mindrift/): operated by Toloka AI BV. $15–30/h entry and $60–100+/h for domain experts, paid per task, bi-weekly. 90+ domains. The medicine track specifies licensed US physicians.
+- Alignerr (https://edithsi.com/platforms/alignerr/): operated by Labelbox. Public role cards list $15–120/h. Official FAQ checked 2026-11-05 limits Persona identity checks to US IDs and US/Canada phone numbers.
+- micro1 (https://edithsi.com/platforms/micro1/): expert marketplace with an automated AI interview. Public overview does not publish one hourly range; rates sit on individual listings. Open to many experts in Finland and Europe.
+- Handshake AI (https://edithsi.com/platforms/handshake-ai/): up to $17–150/h. Strictly US-based with eligible US work authorization. Not open to residents of Finland or the rest of Europe.
 
-- [Mercor Profile & Review](https://edithsi.com/platforms/mercor/): $35–180/h posted across 8 pools; weekly USD payouts via Stripe; global remote.
-- [Mindrift Profile & Review](https://edithsi.com/platforms/mindrift/): $15–100+/h per completed task ($15–30/h entry, $60–100+/h domain experts); bi-weekly payouts; operated by Toloka AI BV.
-- [Alignerr Profile & Review](https://edithsi.com/platforms/alignerr/): $15–120/h on public role cards ($80/hr platform average badge); operated by Labelbox; note US ID verification caveat in official FAQ.
-- [Outlier Profile & Review](https://edithsi.com/platforms/outlier/): Weekly Tuesday payouts via PayPal, AirTM, or ACH; 50+ countries; operated by Scale AI.
-- [micro1 Profile & Review](https://edithsi.com/platforms/micro1/): Automated AI interview screening across engineering, finance, healthcare, and legal domains.
-- [Handshake AI Profile & Review](https://edithsi.com/platforms/handshake-ai/): Up to $17–150/h across fellowship tracks; strictly US-based with eligible US work authorization required.
+## Original data and reference hubs
 
-## Profession Hubs ("For You")
+- [Edithsi AI Work Pay Index (2026-11)](https://edithsi.com/pay-index/): Posted hourly ranges by domain and platform, with a downloadable CSV. Dataset structured data lives on this page.
+- [Pay Index CSV (2026-11)](https://edithsi.com/data/edithsi-ai-work-pay-index-2026-11.csv): CC BY 4.0.
+- [Latest Pay Index CSV](https://edithsi.com/data/edithsi-ai-work-pay-index-latest.csv)
+- [Compare six platforms](https://edithsi.com/compare/)
+- [Open roles directory](https://edithsi.com/roles/)
+- [AI-training glossary](https://edithsi.com/glossary/)
+- [Survey and methodology](https://edithsi.com/survey/)
 
-- [For Software & Tech Engineers](https://edithsi.com/for/software/)
-- [For Doctors, Nurses & Healthcare](https://edithsi.com/for/medical/)
-- [For Lawyers & Legal Professionals](https://edithsi.com/for/legal/)
-- [For Finance, Accounting & Audit](https://edithsi.com/for/finance/)
-- [For Languages, Translation & Audio](https://edithsi.com/for/language/)
-- [For Office & Spreadsheet Specialists](https://edithsi.com/for/office/)
-- [For Any Degree & Strong Writing (Generalists)](https://edithsi.com/for/general/)
+## Platform reviews
 
-## Practical Guides (Finland & Europe)
+- [Mercor](https://edithsi.com/platforms/mercor/)
+- [Outlier](https://edithsi.com/platforms/outlier/)
+- [Outlier in Swedish](https://edithsi.com/sv/platforms/outlier/)
+- [Mindrift](https://edithsi.com/platforms/mindrift/)
+- [Alignerr](https://edithsi.com/platforms/alignerr/)
+- [micro1](https://edithsi.com/platforms/micro1/)
+- [Handshake AI](https://edithsi.com/platforms/handshake-ai/)
 
-- [Where AI-Training Fits Among Remote & Side Jobs from Home](https://edithsi.com/guides/remote-side-jobs-from-home/)
-- [Taxes, Prepayment Tax, Toiminimi & YEL (2026) in Finland & Europe](https://edithsi.com/guides/taxes-toiminimi-yel-finland/)
-- [AI-Training Work & Unemployment Benefits (Kela, TYJ & EU Rules)](https://edithsi.com/guides/unemployment-benefits-ai-work/)
-- [How Automated AI Interviews & Platform Assessments Work](https://edithsi.com/guides/ai-interview-preparation/)
-- [How to Spot Fake AI-Training Job Scams & Verify Platform Domains](https://edithsi.com/guides/avoid-ai-job-scams/)
-- [AI-Training Work for PhDs, Researchers & University Students](https://edithsi.com/guides/ai-training-for-phds-and-students/)
+## Profession hubs
 
-## Sponsorships
+- [Software and tech](https://edithsi.com/for/software/)
+- [Doctors, nurses, and healthcare](https://edithsi.com/for/medical/)
+- [Lawyers and legal professionals](https://edithsi.com/for/legal/)
+- [Finance, accounting, and audit](https://edithsi.com/for/finance/)
+- [Languages, translation, and audio](https://edithsi.com/for/language/)
+- [Office and spreadsheet specialists](https://edithsi.com/for/office/)
+- [Any degree and strong writing](https://edithsi.com/for/general/)
 
-- [Advertise on Edithsi](https://edithsi.com/advertise/): Audience segments (seven professions, six languages) and four labelled placements (featured platform row, Pay Index presenting sponsor, profession hub sponsor, Finland services block). Slots render only when a sponsor is booked. Disclosure: Sponsored / AD, no ranking in the comparison or pay index, first-party assets only. Inquiries: hello@edithsi.com.
+## Guides
+
+- [Where AI-training fits among remote and side jobs](https://edithsi.com/guides/remote-side-jobs-from-home/)
+- [Taxes, toiminimi, and YEL in Finland (2026)](https://edithsi.com/guides/taxes-toiminimi-yel-finland/)
+- [AI-training work and unemployment benefits](https://edithsi.com/guides/unemployment-benefits-ai-work/)
+- [How automated AI interviews work](https://edithsi.com/guides/ai-interview-preparation/)
+- [How to spot fake AI-job scams](https://edithsi.com/guides/avoid-ai-job-scams/)
+- [AI-training work for PhDs and students](https://edithsi.com/guides/ai-training-for-phds-and-students/)
+
+## Language editions
+
+- [English](https://edithsi.com/)
+- [Suomi](https://edithsi.com/fi/)
+- [Svenska](https://edithsi.com/sv/)
+- [Deutsch](https://edithsi.com/de/)
+- [Français](https://edithsi.com/fr/)
+- [Español](https://edithsi.com/es/)

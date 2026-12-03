@@ -1,5 +1,15 @@
-# Edithsi (https://edithsi.com) — Search & AI Crawler Policy
-# Explicitly allow major search engines, AI search bots, and LLM training crawlers.
+# Edithsi (https://edithsi.com) — Search & AI crawler policy
+# Apex host only. www.edithsi.com redirects to https://edithsi.com.
+# Referral redirects under /go/ stay out of search and AI indexes.
+#
+# Explicitly allowed AI search and answer-engine crawlers:
+#   OAI-SearchBot, ChatGPT-User  — ChatGPT Search
+#   PerplexityBot, Perplexity-User — Perplexity
+#   ClaudeBot, Claude-SearchBot, Claude-User — Claude
+#   Applebot, Applebot-Extended — Apple Intelligence / Siri
+#   Google-Extended — Google AI Overviews / Gemini
+#   Bingbot — Bing and Microsoft Copilot
+#   GPTBot — OpenAI model training
 
 User-agent: Googlebot
 Allow: /
@@ -17,6 +27,22 @@ User-agent: ChatGPT-User
 Allow: /
 Disallow: /go/
 
+User-agent: GPTBot
+Allow: /
+Disallow: /go/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /go/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /go/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /go/
+
 User-agent: Claude-SearchBot
 Allow: /
 Disallow: /go/
@@ -25,19 +51,11 @@ User-agent: Claude-User
 Allow: /
 Disallow: /go/
 
-User-agent: PerplexityBot
-Allow: /
-Disallow: /go/
-
 User-agent: Applebot
 Allow: /
 Disallow: /go/
 
-User-agent: GPTBot
-Allow: /
-Disallow: /go/
-
-User-agent: ClaudeBot
+User-agent: Applebot-Extended
 Allow: /
 Disallow: /go/
 
@@ -49,5 +67,6 @@ User-agent: *
 Allow: /
 Disallow: /go/
 
+# IndexNow key (public, not a secret): https://edithsi.com/7f9b2c4e8a1d6f3b5e0c9a8d2f4b7e1c.txt
 Sitemap: https://edithsi.com/sitemap-index.xml
 Sitemap: https://edithsi.com/sitemap.xml
