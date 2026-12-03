@@ -244,19 +244,19 @@
   },
   "privacyPage": {
     "metaTitle": "Tietosuojaseloste (Ei evästeitä) — Edithsi",
-    "metaDescription": "Edithsi-sivuston tietosuoja: ei henkilötietojen keräämistä, ei evästeitä eikä analytiikkaa. Tietoa Vercel Inc. -palvelinlokista.",
+    "metaDescription": "Edithsi-sivuston tietosuoja: ei evästeitä, ei käyttäjätilejä, evästeetön Vercel Web Analytics ja lyhytaikaiset Vercel Inc. -palvelinlokit.",
     "eyebrow": "Tietosuoja",
     "title": "Tietosuojaseloste",
     "lastUpdatedLabel": "Päivitetty viimeksi",
-    "intro": "Toteutin Edithsi-sivuston staattisena oppaana, joka kunnioittaa yksityisyyttäsi. En kerää henkilötietoja, en aseta evästeitä enkä käytä kävijäseurantaohjelmistoja.",
+    "intro": "Toteutin Edithsi-sivuston staattisena oppaana, joka kunnioittaa yksityisyyttäsi. En kerää käyttäjätilejä tai lomaketietoja enkä aseta evästeitä.",
     "sections": [
       {
         "heading": "1. Rekisterinpitäjä",
         "body": "Tämän verkkosivuston ylläpitäjä ja rekisterinpitäjä on {name}, kotipaikka {city}, sähköposti {email}."
       },
       {
-        "heading": "2. Ei henkilötietojen keräämistä, evästeitä tai analytiikkaa",
-        "body": "En kerää tällä sivustolla lainkaan henkilötietoja. Sivustolla ei ole käyttäjätilejä, yhteydenottolomakkeita, evästeitä, analytiikkaskriptejä eikä seurantapikseleitä."
+        "heading": "2. Ei käyttäjätilejä, lomakkeita eikä evästeitä",
+        "body": "En kerää henkilötietoja käyttäjätilien tai lomakkeiden kautta, enkä aseta evästeitä tai mainospikseleitä. Käytän Vercel Web Analytics -mittausta, joka on evästeetön ja jonka tarjoaa sivuston hostaaja Vercel Inc. Se tallentaa koottuja sivunäyttöjä (sivun polku, viittaava sivu sekä karkea laite- ja maataso), jotta näen, mitä oppaita luetaan. Se ei tunnista sinua eikä seuraa sinua muille sivustoille."
       },
       {
         "heading": "3. Palvelinympäristö ja tietoturvalokit (Vercel Inc.)",
@@ -290,7 +290,7 @@
       },
       {
         "heading": "Mainos- ja suosittelulinkki-ilmoitus",
-        "body": "Tämän sivuston sivut sisältävät suosittelulinkkejä (referral links) Mercoriin ja micro1:een ja ovat luonteeltaan mainontaa. Jos siirryt alustoille linkkini kautta ja työllistyt projektiin, voin saada suosittelupalkkion ilman, että siitä aiheutuu sinulle kuluja."
+        "body": "Tämän sivuston sivut sisältävät suosittelulinkkejä (referral links) Mercoriin ja micro1:een ja ovat luonteeltaan mainontaa. Jos siirryt alustoille linkkini kautta ja työllistyt projektiin, voin saada suosittelupalkkion ilman, että siitä aiheutuu sinulle kuluja. Mahdollinen sponsori näkyy vain paikassa, jossa lukee Sponsoroitu ja MAINOS. Se ei muuta vertailutaulukoita eikä palkkioindeksiä."
       },
       {
         "heading": "Tehtävä- ja palkkiotietojen ajantasaisuus",

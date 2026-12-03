@@ -11,6 +11,7 @@ interface Props {
 
 const { lang } = Astro.props;
 const t = getDictionary(lang);
+const PRIVACY_UPDATED = '2026-12-03';
 ---
 <!-- Review with a lawyer before launch -->
 <BaseLayout
@@ -18,13 +19,14 @@ const t = getDictionary(lang);
   page="privacy"
   title={t.privacyPage.metaTitle}
   description={t.privacyPage.metaDescription}
+  dateModified={PRIVACY_UPDATED}
 >
   <section class="section">
     <div class="container">
       <span class="eyebrow">{t.privacyPage.eyebrow}</span>
       <h1>{t.privacyPage.title}</h1>
       <p class="role-card__pay-disclaimer mb-space-4">
-        {t.privacyPage.lastUpdatedLabel}: <time datetime={CHECKED_ON}>{CHECKED_ON}</time>
+        {t.privacyPage.lastUpdatedLabel}: <time datetime={PRIVACY_UPDATED}>{PRIVACY_UPDATED}</time>
       </p>
       <p class="lead">{t.privacyPage.intro}</p>
 

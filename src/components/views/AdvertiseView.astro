@@ -1,0 +1,137 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { OPERATOR } from '../../config';
+import { getAdvertiseContent } from '../../data/advertiseContent';
+import {
+  AUDIENCE_SLUGS,
+  LANGUAGES,
+  getAudiencePath,
+  getDictionary,
+  getPagePath,
+  type Lang,
+} from '../../i18n';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = getDictionary(lang);
+const content = getAdvertiseContent(lang);
+
+const breadcrumbs = [
+  { name: t.nav.home, url: getPagePath(lang, 'home') },
+  { name: content.breadcrumb, url: getPagePath(lang, 'advertise') },
+];
+
+const mailto = `mailto:${OPERATOR.email}?subject=${encodeURIComponent('Edithsi sponsorship inquiry')}`;
+
+const languageLinks = LANGUAGES.map((code) => ({
+  code,
+  name: getDictionary(code).langNative,
+  href: getPagePath(code, 'home'),
+}));
+---
+
+<BaseLayout
+  lang={lang}
+  page="advertise"
+  title={content.metaTitle}
+  description={content.metaDescription}
+  breadcrumbs={breadcrumbs}
+  dateModified="2026-12-03"
+>
+  <section class="section">
+    <div class="container">
+      <span class="eyebrow">{content.eyebrow}</span>
+      <h1>{content.h1}</h1>
+      <p class="lead">{content.lead}</p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="advertise-audiences">
+    <div class="container">
+      <h2 id="advertise-audiences">{content.audienceHeading}</h2>
+      <p>{content.audienceIntro}</p>
+      <ul class="related-links-grid">
+        {
+          AUDIENCE_SLUGS.map((slug) => (
+            <li>
+              <a href={getAudiencePath(lang, slug)} class="related-card-link">
+                {t.audiences[slug].label} →
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="advertise-languages">
+    <div class="container">
+      <h2 id="advertise-languages">{content.languagesHeading}</h2>
+      <p>{content.languagesIntro}</p>
+      <ul class="related-links-grid">
+        {
+          languageLinks.map((item) => (
+            <li>
+              <a href={item.href} class="related-card-link" hreflang={item.code}>
+                {item.name} →
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="advertise-placements">
+    <div class="container">
+      <h2 id="advertise-placements">{content.placementsHeading}</h2>
+      <p>{content.placementsIntro}</p>
+      <p class="disclosure-banner">{content.availabilityNote}</p>
+      <div class="facts-grid">
+        {
+          content.placements.map((placement) => (
+            <article class="fact-card">
+              <h3 class="fact-card__title">{placement.name}</h3>
+              <p class="fact-card__body">
+                <strong>{placement.where}</strong>
+              </p>
+              <p class="fact-card__body">{placement.body}</p>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="advertise-inquiry">
+    <div class="container">
+      <h2 id="advertise-inquiry">{content.inquiryHeading}</h2>
+      <p class="lead">{content.inquiryBody}</p>
+      <p>
+        <a class="btn btn--primary" href={mailto}>{content.inquiryCta}</a>
+      </p>
+      <p>
+        <a href={mailto}>{OPERATOR.email}</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="advertise-policy">
+    <div class="container">
+      <h2 id="advertise-policy">{content.policyHeading}</h2>
+      {
+        content.policyPoints.map((point) => (
+          <div class="prose-section">
+            <h3>{point.title}</h3>
+            <p>{point.body}</p>
+          </div>
+        ))
+      }
+      <h2>{content.editorialHeading}</h2>
+      <p>{content.editorialBody}</p>
+    </div>
+  </section>
+</BaseLayout>

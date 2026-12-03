@@ -24,6 +24,7 @@ const ALL_PAGES: PageKey[] = [
   'how-it-works',
   'privacy',
   'legal',
+  'advertise',
 ];
 
 export const GET: APIRoute = () => {

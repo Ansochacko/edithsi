@@ -245,19 +245,19 @@
   },
   "privacyPage": {
     "metaTitle": "Confidentialité (Sans cookies) — Edithsi",
-    "metaDescription": "Politique de confidentialité d'Edithsi : aucune donnée personnelle collectée, aucun cookie, aucune analyse et journaux de sécurité Vercel Inc.",
+    "metaDescription": "Politique de confidentialité d'Edithsi : aucun cookie, aucun compte, Vercel Web Analytics sans cookie et journaux de sécurité Vercel Inc.",
     "eyebrow": "Protection des données",
     "title": "Politique de confidentialité",
     "lastUpdatedLabel": "Dernière mise à jour",
-    "intro": "J'ai conçu Edithsi comme un site statique d'information respectueux de votre vie privée. Je ne collecte aucune donnée personnelle, ne dépose aucun cookie et n'utilise aucun outil d'analyse.",
+    "intro": "J'ai conçu Edithsi comme un site statique d'information respectueux de votre vie privée. Je ne collecte ni compte ni donnée de formulaire, et je ne dépose aucun cookie.",
     "sections": [
       {
         "heading": "1. Responsable du traitement",
         "body": "Le responsable du traitement de ce site est {name}, établi à {city}, joignable par e-mail à {email}."
       },
       {
-        "heading": "2. Aucune collecte de données personnelles, ni cookies, ni analyse",
-        "body": "Je ne collecte aucune donnée personnelle sur ce site. Il n'y a ni compte utilisateur, ni formulaire, ni cookie, ni script d'analyse, ni pixel de suivi."
+        "heading": "2. Ni compte, ni formulaire, ni cookie",
+        "body": "Je ne collecte pas de données personnelles via des comptes ou des formulaires, et je ne dépose ni cookie ni pixel publicitaire. J'utilise Vercel Web Analytics, un outil de mesure sans cookie fourni par l'hébergeur Vercel Inc. Il enregistre des pages vues agrégées (chemin, référent et signaux grossiers d'appareil et de pays) pour que je voie quels guides sont lus. Il ne vous identifie pas et ne vous suit pas sur d'autres sites."
       },
       {
         "heading": "3. Hébergement et journaux de sécurité (Vercel Inc.)",
@@ -291,7 +291,7 @@
       },
       {
         "heading": "Information sur la publicité et les liens de parrainage",
-        "body": "Les pages de ce site contiennent des liens de parrainage vers Mercor et micro1 et constituent une communication commerciale (publicité). Si vous suivez un lien de parrainage et êtes retenu pour un projet, je peux percevoir une prime sans frais pour vous."
+        "body": "Les pages de ce site contiennent des liens de parrainage vers Mercor et micro1 et constituent une communication commerciale (publicité). Si vous suivez un lien de parrainage et êtes retenu pour un projet, je peux percevoir une prime sans frais pour vous. Un emplacement sponsorisé, lorsqu’il existe, n’apparaît que dans un encadré marqué Sponsorisé et PUBLICITÉ. Il ne modifie ni les tableaux comparatifs ni l’indice des tarifs."
       },
       {
         "heading": "Mise à jour des informations sur les missions",

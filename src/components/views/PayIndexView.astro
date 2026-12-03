@@ -2,10 +2,13 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import FaqList from '../FaqList.astro';
 import AuthorBox from '../AuthorBox.astro';
+import SponsoredSlot from '../SponsoredSlot.astro';
+import HubLinks from '../HubLinks.astro';
 import payIndex from '../../data/pay-index/2026-11.json';
 import rolesRaw from '../../data/roles.json';
 import { SITE_URL, CHECKED_ON, buildGoUrl, buildMicro1GoUrl } from '../../config';
 import { getPayIndexPageContent } from '../../data/hubPagesContent';
+import { getComparePageContent } from '../../data/platformContent';
 import {
   getDictionary,
   getPagePath,
@@ -23,6 +26,7 @@ interface Props {
 const { lang } = Astro.props;
 const t = getDictionary(lang);
 const content = getPayIndexPageContent(lang);
+const compare = getComparePageContent(lang);
 
 const breadcrumbs = [
   { name: t.nav.home, url: getPagePath(lang, 'home') },
@@ -146,6 +150,8 @@ const ui = UI_LABELS[lang];
         <p class="direct-answer-box__text">{content.directAnswer}</p>
       </div>
 
+      <SponsoredSlot lang={lang} placement="pay-index" />
+
       <div class="btn-group">
         <a
           href={`/data/edithsi-ai-work-pay-index-${payIndex.edition}.csv`}
@@ -155,7 +161,7 @@ const ui = UI_LABELS[lang];
           {content.downloadCsvLabel} ({payIndex.edition} CSV) ↓
         </a>
         <a href={getPagePath(lang, 'compare')} class="btn btn--secondary">
-          Compare All 6 Platforms →
+          {compare.h1} →
         </a>
       </div>
     </div>
@@ -303,6 +309,12 @@ const ui = UI_LABELS[lang];
       <h2 id="pay-faq-heading">{ui.faqHeading}</h2>
       <FaqList items={content.faqs} />
       <AuthorBox lang={lang} />
+    </div>
+  </section>
+
+  <section class="section section--compact" aria-labelledby="pay-index-related">
+    <div class="container">
+      <HubLinks lang={lang} headingId="pay-index-related" guides dataHubs omit="pay-index" />
     </div>
   </section>
 </BaseLayout>

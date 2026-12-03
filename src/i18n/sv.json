@@ -245,19 +245,19 @@
   },
   "privacyPage": {
     "metaTitle": "Integritetspolicy (Inga kakor) — Edithsi",
-    "metaDescription": "Integritetspolicy för Edithsi: inga personuppgifter samlas in, inga kakor, ingen analys och korta säkerhetsloggar hos Vercel Inc.",
+    "metaDescription": "Integritetspolicy för Edithsi: inga kakor, inga konton, kakorfri Vercel Web Analytics och korta säkerhetsloggar hos Vercel Inc.",
     "eyebrow": "Dataskydd & integritet",
     "title": "Integritetspolicy",
     "lastUpdatedLabel": "Senast uppdaterad",
-    "intro": "Jag har byggt Edithsi som en statisk informationssida som respekterar din integritet. Jag samlar inte in några personuppgifter, sätter inga kakor och använder ingen besöksanalys.",
+    "intro": "Jag har byggt Edithsi som en statisk informationssida som respekterar din integritet. Jag samlar inte in konton eller formulärdata och sätter inga kakor.",
     "sections": [
       {
         "heading": "1. Personuppgiftsansvarig",
         "body": "Personuppgiftsansvarig för denna webbplats är {name}, med säte i {city}, nåbar via e-post på {email}."
       },
       {
-        "heading": "2. Ingen insamling av personuppgifter, kakor eller analys",
-        "body": "Jag samlar inte in några personuppgifter på den här webbplatsen. Det finns inga användarkonton, kontaktformulär, kakor (cookies), analysskript eller spårningspixlar."
+        "heading": "2. Inga konton, kontaktformulär eller kakor",
+        "body": "Jag samlar inte in personuppgifter via konton eller formulär, och jag sätter inga kakor eller annonspixlar. Jag använder Vercel Web Analytics, ett kakorfritt mätverktyg från värden Vercel Inc. Det registrerar aggregerade sidvisningar (sökväg, hänvisare och grova enhets- och landssignaler) så att jag ser vilka guider som används. Det identifierar inte dig och följer dig inte till andra webbplatser."
       },
       {
         "heading": "3. Webbhotell och säkerhetsloggar (Vercel Inc.)",
@@ -291,7 +291,7 @@
       },
       {
         "heading": "Information om reklam och värvningslänkar",
-        "body": "Sidorna på denna webbplats innehåller värvningslänkar (referral links) till Mercor och micro1 och utgör marknadsföring/reklam. Om du går vidare via en sådan länk och anlitas för ett projekt kan jag få en värvningsbonus utan kostnad för dig."
+        "body": "Sidorna på denna webbplats innehåller värvningslänkar (referral links) till Mercor och micro1 och utgör marknadsföring/reklam. Om du går vidare via en sådan länk och anlitas för ett projekt kan jag få en värvningsbonus utan kostnad för dig. En bokad sponsring, när en sådan finns, visas bara i en ruta märkt Sponsrad och REKLAM. Den ändrar inte jämförelsetabellerna eller ersättningsindexet."
       },
       {
         "heading": "Uppgifter om uppdrag och arvoden",

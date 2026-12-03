@@ -2,8 +2,10 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import FaqList from '../FaqList.astro';
 import AuthorBox from '../AuthorBox.astro';
+import HubLinks from '../HubLinks.astro';
 import { CHECKED_ON } from '../../config';
-import { getSurveyPageContent } from '../../data/hubPagesContent';
+import { getPayIndexPageContent, getSurveyPageContent } from '../../data/hubPagesContent';
+import { getComparePageContent } from '../../data/platformContent';
 import { getDictionary, getPagePath, type Lang } from '../../i18n';
 
 interface Props {
@@ -13,6 +15,8 @@ interface Props {
 const { lang } = Astro.props;
 const t = getDictionary(lang);
 const content = getSurveyPageContent(lang);
+const payIndexPage = getPayIndexPageContent(lang);
+const comparePage = getComparePageContent(lang);
 
 const breadcrumbs = [
   { name: t.nav.home, url: getPagePath(lang, 'home') },
@@ -105,10 +109,10 @@ const ui = UI_LABELS[lang];
 
       <div class="btn-group">
         <a href={getPagePath(lang, 'pay-index')} class="btn btn--primary">
-          View Live Edithsi AI Work Pay Index →
+          {payIndexPage.h1} →
         </a>
         <a href={getPagePath(lang, 'compare')} class="btn btn--secondary">
-          Compare All 6 Platforms →
+          {comparePage.h1} →
         </a>
       </div>
     </div>
@@ -160,6 +164,20 @@ const ui = UI_LABELS[lang];
       <h2 id="survey-faq-heading">{ui.faqH2}</h2>
       <FaqList items={content.faqs} />
       <AuthorBox lang={lang} />
+    </div>
+  </section>
+
+  <section class="section section--compact" aria-labelledby="survey-related">
+    <div class="container">
+      <HubLinks
+        lang={lang}
+        headingId="survey-related"
+        platforms
+        professions
+        guides
+        dataHubs
+        omit="survey"
+      />
     </div>
   </section>
 </BaseLayout>

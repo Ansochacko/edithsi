@@ -1,0 +1,182 @@
+---
+import platforms from '../data/platforms.json';
+import {
+  getComparePageContent,
+} from '../data/platformContent';
+import {
+  getGlossaryPageContent,
+  getGuidePageContent,
+  getPayIndexPageContent,
+  getSurveyPageContent,
+} from '../data/hubPagesContent';
+import {
+  AUDIENCE_SLUGS,
+  GUIDE_SLUGS,
+  PLATFORM_SLUGS,
+  getAudiencePath,
+  getDictionary,
+  getGuidePath,
+  getPagePath,
+  getPlatformPath,
+  type Lang,
+} from '../i18n';
+
+interface Props {
+  lang: Lang;
+  headingId?: string;
+  platforms?: boolean;
+  professions?: boolean;
+  guides?: boolean;
+  dataHubs?: boolean;
+  omit?: 'compare' | 'pay-index' | 'glossary' | 'survey';
+}
+
+const {
+  lang,
+  headingId = 'hub-links-heading',
+  platforms: showPlatforms = false,
+  professions: showProfessions = false,
+  guides: showGuides = false,
+  dataHubs: showDataHubs = false,
+  omit,
+} = Astro.props;
+
+const t = getDictionary(lang);
+
+const HEADINGS: Record<
+  Lang,
+  { related: string; platforms: string; professions: string; guides: string; data: string }
+> = {
+  en: {
+    related: 'Related platform hubs, profession hubs, and guides',
+    platforms: 'Platform profiles',
+    professions: 'Profession hubs',
+    guides: 'Practical guides',
+    data: 'Original data hubs',
+  },
+  fi: {
+    related: 'Aiheeseen liittyvät alustat, ammattialasivut ja oppaat',
+    platforms: 'Alustaprofiilit',
+    professions: 'Ammattialasivut',
+    guides: 'Käytännön oppaat',
+    data: 'Tutkimusdata',
+  },
+  sv: {
+    related: 'Relaterade plattformshubbar, yrkeshubbar och guider',
+    platforms: 'Plattformsprofiler',
+    professions: 'Yrkeshubbar',
+    guides: 'Praktiska guider',
+    data: 'Originaldata',
+  },
+  de: {
+    related: 'Verwandte Plattform-Profile, Berufsgruppen und Ratgeber',
+    platforms: 'Plattform-Profile',
+    professions: 'Berufsgruppen',
+    guides: 'Praxis-Ratgeber',
+    data: 'Originaldaten',
+  },
+  fr: {
+    related: 'Profils de plateformes, pages métiers et guides associés',
+    platforms: 'Profils des plateformes',
+    professions: 'Pages métiers',
+    guides: 'Guides pratiques',
+    data: 'Données originales',
+  },
+  es: {
+    related: 'Perfiles de plataformas, especialidades y guías relacionadas',
+    platforms: 'Perfiles de plataformas',
+    professions: 'Especialidades',
+    guides: 'Guías prácticas',
+    data: 'Datos originales',
+  },
+};
+
+const labels = HEADINGS[lang];
+const compare = getComparePageContent(lang);
+const payIndex = getPayIndexPageContent(lang);
+const glossary = getGlossaryPageContent(lang);
+const survey = getSurveyPageContent(lang);
+
+const dataLinks = [
+  { key: 'compare' as const, href: getPagePath(lang, 'compare'), label: compare.h1 },
+  { key: 'pay-index' as const, href: getPagePath(lang, 'pay-index'), label: payIndex.h1 },
+  { key: 'glossary' as const, href: getPagePath(lang, 'glossary'), label: glossary.h1 },
+  { key: 'survey' as const, href: getPagePath(lang, 'survey'), label: survey.h1 },
+].filter((item) => item.key !== omit);
+---
+
+<h2 id={headingId}>{labels.related}</h2>
+
+{
+  showDataHubs && (
+    <>
+      <h3 class="hub-links__sub">{labels.data}</h3>
+      <ul class="related-links-grid">
+        {dataLinks.map((item) => (
+          <li>
+            <a href={item.href} class="related-card-link">
+              {item.label} →
+            </a>
+          </li>
+        ))}
+      </ul>
+    </>
+  )
+}
+
+{
+  showPlatforms && (
+    <>
+      <h3 class="hub-links__sub">{labels.platforms}</h3>
+      <ul class="related-links-grid">
+        {PLATFORM_SLUGS.map((slug) => {
+          const platform = platforms.find((item) => item.slug === slug);
+          return (
+            <li>
+              <a href={getPlatformPath(lang, slug)} class="related-card-link">
+                {platform?.name ?? slug} →
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+    </>
+  )
+}
+
+{
+  showProfessions && (
+    <>
+      <h3 class="hub-links__sub">{labels.professions}</h3>
+      <ul class="related-links-grid">
+        {AUDIENCE_SLUGS.map((slug) => (
+          <li>
+            <a href={getAudiencePath(lang, slug)} class="related-card-link">
+              {t.audiences[slug].label} →
+            </a>
+          </li>
+        ))}
+      </ul>
+    </>
+  )
+}
+
+{
+  showGuides && (
+    <>
+      <h3 class="hub-links__sub">{labels.guides}</h3>
+      <ul class="related-links-grid">
+        {GUIDE_SLUGS.map((slug) => {
+          const guide = getGuidePageContent(lang, slug);
+          return (
+            <li>
+              <a href={getGuidePath(lang, slug)} class="related-card-link">
+                {guide.h1} →
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+    </>
+  )
+}

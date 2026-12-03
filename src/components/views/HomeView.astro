@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import AuthorBox from '../AuthorBox.astro';
+import SponsoredSlot from '../SponsoredSlot.astro';
 import rolesRaw from '../../data/roles.json';
 import platforms from '../../data/platforms.json';
 import { buildGoUrl, CHECKED_ON } from '../../config';
@@ -552,6 +553,8 @@ const getLocalizedRole = (id: string, role: RoleEntry) => {
               })
             }
           </div>
+
+          <SponsoredSlot lang={lang} placement="featured-platform" />
 
           <div class="btn-group mt-space-6">
             <a href={getPagePath(lang, 'compare')} class="btn btn--primary">

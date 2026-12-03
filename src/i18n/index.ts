@@ -55,6 +55,7 @@ export type PageKey =
   | 'how-it-works'
   | 'privacy'
   | 'legal'
+  | 'advertise'
   | `for/${AudienceSlug}`
   | `platforms/${PlatformSlug}`
   | `guides/${GuideSlug}`;

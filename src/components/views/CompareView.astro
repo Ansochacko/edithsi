@@ -5,12 +5,16 @@ import AuthorBox from '../AuthorBox.astro';
 import platforms from '../../data/platforms.json';
 import { CHECKED_ON, buildGoUrl, buildMicro1GoUrl } from '../../config';
 import { getComparePageContent } from '../../data/platformContent';
+import { getGuidePageContent, getPayIndexPageContent } from '../../data/hubPagesContent';
 import {
+  AUDIENCE_SLUGS,
+  GUIDE_SLUGS,
   PLATFORM_SLUGS,
+  getAudiencePath,
   getDictionary,
+  getGuidePath,
   getPagePath,
   getPlatformPath,
-  getGuidePath,
   type PlatformSlug,
   type Lang,
 } from '../../i18n';
@@ -22,6 +26,7 @@ interface Props {
 const { lang } = Astro.props;
 const t = getDictionary(lang);
 const content = getComparePageContent(lang);
+const payIndexPage = getPayIndexPageContent(lang);
 
 const breadcrumbs = [
   { name: t.nav.home, url: getPagePath(lang, 'home') },
@@ -255,14 +260,26 @@ const ui = UI_LABELS[lang];
         })}
         <li>
           <a href={getPagePath(lang, 'pay-index')} class="related-card-link">
-            Edithsi AI Work Pay Index (Dataset & CSV) →
+            {payIndexPage.h1} →
           </a>
         </li>
-        <li>
-          <a href={getGuidePath(lang, 'taxes-toiminimi-yel-finland')} class="related-card-link">
-            Taxes, Toiminimi & YEL Guide (2026) →
-          </a>
-        </li>
+        {AUDIENCE_SLUGS.map((slug) => (
+          <li>
+            <a href={getAudiencePath(lang, slug)} class="related-card-link">
+              {t.audiences[slug].label} →
+            </a>
+          </li>
+        ))}
+        {GUIDE_SLUGS.map((slug) => {
+          const guide = getGuidePageContent(lang, slug);
+          return (
+            <li>
+              <a href={getGuidePath(lang, slug)} class="related-card-link">
+                {guide.h1} →
+              </a>
+            </li>
+          );
+        })}
       </ul>
       <AuthorBox lang={lang} />
     </div>

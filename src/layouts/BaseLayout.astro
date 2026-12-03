@@ -1,6 +1,11 @@
 ---
 import '../styles/global.css';
+// Production mode loads /_vercel/insights/script.js on this origin and
+// beacons to /_vercel/insights/*. script-src 'self' and connect-src 'self'
+// already allow that. Do not switch mode to development: that host is blocked.
+import Analytics from '@vercel/analytics/astro';
 import { SITE_NAME, SITE_URL } from '../config';
+import { getAdvertiseContent } from '../data/advertiseContent';
 import type { Lang, PageKey, AudienceSlug } from '../i18n';
 import {
   getDictionary,
@@ -38,6 +43,7 @@ interface Props {
   faqsSchema?: FaqSchemaItem[];
   datasetSchema?: DatasetSchemaOptions;
   noindex?: boolean;
+  dateModified?: string;
 }
 
 const {
@@ -53,6 +59,7 @@ const {
   faqsSchema,
   datasetSchema,
   noindex = false,
+  dateModified,
 } = Astro.props;
 
 const t = getDictionary(lang);
@@ -70,6 +77,7 @@ function getDefaultPageLabel(p: PageKey): string {
   if (p === 'how-it-works') return t.nav.howItWorks;
   if (p === 'privacy') return t.nav.privacy;
   if (p === 'legal') return t.nav.legal;
+  if (p === 'advertise') return getAdvertiseContent(lang).breadcrumb;
   if (p.startsWith('for/')) {
     const slug = p.slice(4) as AudienceSlug;
     return t.audiences[slug]?.label ?? slug;
@@ -96,6 +104,7 @@ const jsonLd = buildJsonLdGraph({
   article: articleSchema,
   faqs: faqsSchema,
   dataset: datasetSchema,
+  dateModified,
 });
 
 const ogLocaleMap: Record<Lang, string> = {
@@ -172,6 +181,7 @@ const ogLocaleMap: Record<Lang, string> = {
       type="application/ld+json"
       set:html={JSON.stringify(jsonLd)}
     />
+    <Analytics mode="production" />
   </head>
   <body>
     <a href="#main-content" class="skip-link">{t.skipToContent}</a>

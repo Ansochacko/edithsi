@@ -245,19 +245,19 @@
   },
   "privacyPage": {
     "metaTitle": "Privacidad (Sin cookies) — Edithsi",
-    "metaDescription": "Aviso de privacidad de Edithsi: no se recopilan datos personales, sin cookies ni analítica, y registros breves de seguridad en Vercel Inc.",
+    "metaDescription": "Aviso de privacidad de Edithsi: sin cookies, sin cuentas, Vercel Web Analytics sin cookies y registros breves de seguridad en Vercel Inc.",
     "eyebrow": "Protección de datos",
     "title": "Aviso de privacidad",
     "lastUpdatedLabel": "Última actualización",
-    "intro": "He creado Edithsi como un sitio informativo estático que respeta tu privacidad. No recopilo datos personales, no instalo cookies ni utilizo herramientas de analítica.",
+    "intro": "He creado Edithsi como un sitio informativo estático que respeta tu privacidad. No recopilo cuentas ni datos de formularios, y no instalo cookies.",
     "sections": [
       {
         "heading": "1. Responsable del tratamiento",
         "body": "El responsable del tratamiento de este sitio web es {name}, con domicilio en {city} y correo de contacto {email}."
       },
       {
-        "heading": "2. Sin recogida de datos personales, cookies ni analítica",
-        "body": "No recopilo datos personales en este sitio web. No existen cuentas de usuario, formularios de contacto, cookies, scripts de analítica ni píxeles de seguimiento."
+        "heading": "2. Sin cuentas, formularios ni cookies",
+        "body": "No recopilo datos personales mediante cuentas o formularios, y no instalo cookies ni píxeles publicitarios. Uso Vercel Web Analytics, una medición sin cookies del alojamiento Vercel Inc. Registra páginas vistas agregadas (ruta, referente y señales generales de dispositivo y país) para ver qué guías se leen. No te identifica y no te sigue en otros sitios."
       },
       {
         "heading": "3. Alojamiento y registros técnicos de seguridad (Vercel Inc.)",
@@ -291,7 +291,7 @@
       },
       {
         "heading": "Aviso sobre publicidad y enlaces de referido",
-        "body": "Las páginas de este sitio contienen enlaces de referido hacia Mercor y micro1 y constituyen publicidad comercial. Si accedes a una plataforma mediante uno de mis enlaces y te contratan, puedo recibir una bonificación por recomendación sin coste adicional para ti."
+        "body": "Las páginas de este sitio contienen enlaces de referido hacia Mercor y micro1 y constituyen publicidad comercial. Si accedes a una plataforma mediante uno de mis enlaces y te contratan, puedo recibir una bonificación por recomendación sin coste adicional para ti. Un patrocinio contratado, cuando existe, aparece solo en un espacio marcado como Patrocinado y PUBLICIDAD. No modifica las tablas comparativas ni el índice salarial."
       },
       {
         "heading": "Exactitud de los resúmenes de puestos y tarifas",

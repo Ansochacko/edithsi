@@ -4,10 +4,12 @@ import RoleCard, { type RoleEntry } from '../RoleCard.astro';
 import Micro1Callout from '../Micro1Callout.astro';
 import FaqList from '../FaqList.astro';
 import AuthorBox from '../AuthorBox.astro';
+import SponsoredSlot from '../SponsoredSlot.astro';
 import rolesRaw from '../../data/roles.json';
 import payIndex from '../../data/pay-index/2026-11.json';
 import { CHECKED_ON, buildGoUrl, buildMicro1GoUrl } from '../../config';
 import { getAudiencePageContent } from '../../data/audiencePages';
+import { getGlossaryPageContent, getGuidePageContent, getSurveyPageContent } from '../../data/hubPagesContent';
 import {
   getDictionary,
   getPagePath,
@@ -196,6 +198,9 @@ const MULTI_PLATFORM_LABELS: Record<
 };
 
 const mp = MULTI_PLATFORM_LABELS[lang];
+const glossaryLink = getGlossaryPageContent(lang);
+const surveyLink = getSurveyPageContent(lang);
+const scamsLink = getGuidePageContent(lang, 'avoid-ai-job-scams');
 ---
 
 <BaseLayout
@@ -215,6 +220,7 @@ const mp = MULTI_PLATFORM_LABELS[lang];
           <span class="eyebrow">{t.audiencePage.needsContentNotice}</span>
           <h1>{content.h1}</h1>
           <p class="lead">{t.audiencePage.needsContentNotice}</p>
+          <SponsoredSlot lang={lang} placement="profession-hub" audience={slug} />
         </div>
       </section>
     ) : (
@@ -231,6 +237,7 @@ const mp = MULTI_PLATFORM_LABELS[lang];
                 <p>{p}</p>
               ))}
             </div>
+            <SponsoredSlot lang={lang} placement="profession-hub" audience={slug} />
             <div class="btn-group">
               <a href="#matching-roles" class="btn btn--primary">
                 {t.audiencePage.matchingRolesHeading}
@@ -399,6 +406,21 @@ const mp = MULTI_PLATFORM_LABELS[lang];
               <li>
                 <a href={getGuidePath(lang, 'ai-interview-preparation')} class="related-card-link">
                   {mp.interviewGuideLink} →
+                </a>
+              </li>
+              <li>
+                <a href={getGuidePath(lang, 'avoid-ai-job-scams')} class="related-card-link">
+                  {scamsLink.h1} →
+                </a>
+              </li>
+              <li>
+                <a href={getPagePath(lang, 'glossary')} class="related-card-link">
+                  {glossaryLink.h1} →
+                </a>
+              </li>
+              <li>
+                <a href={getPagePath(lang, 'survey')} class="related-card-link">
+                  {surveyLink.h1} →
                 </a>
               </li>
             </ul>

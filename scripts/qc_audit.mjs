@@ -150,7 +150,16 @@ if (fs.existsSync(robotsPath)) {
   assert(robots.includes('User-agent: ChatGPT-User'), 'robots.txt allows ChatGPT-User');
   assert(robots.includes('User-agent: PerplexityBot'), 'robots.txt allows PerplexityBot');
   assert(robots.includes('User-agent: Claude-SearchBot'), 'robots.txt allows Claude-SearchBot');
-  assert(robots.includes('Sitemap: https://edithsi.com/sitemap-index.xml') || robots.includes('Sitemap: https://edithsi.com/sitemap.xml'), 'robots.txt specifies sitemap');
+  assert(robots.includes('Sitemap: https://edithsi.com/sitemap-index.xml'), 'robots.txt declares sitemap-index.xml');
+  assert(robots.includes('Sitemap: https://edithsi.com/sitemap.xml'), 'robots.txt declares sitemap.xml');
+}
+
+const vercelJsonPath = path.resolve('vercel.json');
+if (fs.existsSync(vercelJsonPath)) {
+  const vercelJson = fs.readFileSync(vercelJsonPath, 'utf-8');
+  assert(vercelJson.includes("script-src 'self'"), "CSP script-src stays 'self'");
+  assert(!vercelJson.includes('unsafe-inline'), 'CSP does not add unsafe-inline');
+  assert(!vercelJson.includes('va.vercel-scripts.com'), 'CSP does not allow the third-party analytics host');
 }
 
 const llmsPath = path.join(DIST_DIR, 'llms.txt');
@@ -165,6 +174,57 @@ if (fs.existsSync(llmsPath)) {
 
 const sitemapIndexPath = path.join(DIST_DIR, 'sitemap-index.xml');
 assert(fs.existsSync(sitemapIndexPath), 'sitemap-index.xml exists in dist/');
+const hreflangSitemapPath = path.join(DIST_DIR, 'sitemap.xml');
+assert(fs.existsSync(hreflangSitemapPath), 'hreflang sitemap.xml exists in dist/');
+if (fs.existsSync(hreflangSitemapPath)) {
+  const hreflangSitemap = fs.readFileSync(hreflangSitemapPath, 'utf-8');
+  assert(hreflangSitemap.includes('https://edithsi.com/advertise/'), 'sitemap.xml lists /advertise/');
+  assert(hreflangSitemap.includes('https://edithsi.com/fi/advertise/'), 'sitemap.xml lists the Finnish advertise page');
+  assert(!hreflangSitemap.includes('/go/'), 'sitemap.xml excludes /go/ redirects');
+  assert(!hreflangSitemap.includes('/og/'), 'sitemap.xml excludes OG image routes');
+}
+
+if (fs.existsSync(sitemapIndexPath)) {
+  const indexXml = fs.readFileSync(sitemapIndexPath, 'utf-8');
+  const childLocs = [...indexXml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+  let astroSitemap = '';
+  for (const loc of childLocs) {
+    const childName = loc.replace('https://edithsi.com/', '');
+    const childPath = path.join(DIST_DIR, childName);
+    if (fs.existsSync(childPath)) {
+      astroSitemap += fs.readFileSync(childPath, 'utf-8');
+    }
+  }
+  assert(astroSitemap.length > 0, 'sitemap-index.xml points at a generated urlset');
+  assert(!astroSitemap.includes('/og/'), 'Astro sitemap excludes OG image routes');
+  assert(!astroSitemap.includes('/go/'), 'Astro sitemap excludes /go/ redirects');
+  assert(!astroSitemap.includes('/404'), 'Astro sitemap excludes the 404 page');
+  assert(astroSitemap.includes('/advertise/'), 'Astro sitemap includes /advertise/');
+}
+
+const advertisePath = path.join(DIST_DIR, 'advertise/index.html');
+assert(fs.existsSync(advertisePath), 'English /advertise/ page is generated');
+if (fs.existsSync(advertisePath)) {
+  const advertiseHtml = fs.readFileSync(advertisePath, 'utf-8');
+  assert(advertiseHtml.includes('hreflang="fi"'), '/advertise/ has reciprocal hreflang');
+  assert(advertiseHtml.includes('mailto:hello@edithsi.com'), '/advertise/ offers a mailto inquiry path');
+  assert(advertiseHtml.includes('Featured platform row'), '/advertise/ lists the featured platform placement');
+  assert(advertiseHtml.includes('Pay Index presenting sponsor'), '/advertise/ lists the pay index placement');
+  assert(advertiseHtml.includes('Profession hub sponsor'), '/advertise/ lists the profession hub placement');
+  assert(advertiseHtml.includes('Finland services block'), '/advertise/ lists the Finland services placement');
+  assert(advertiseHtml.includes('"@type":"WebPage"') || advertiseHtml.includes('"@type": "WebPage"'), '/advertise/ has WebPage structured data');
+}
+assert(fs.existsSync(path.join(DIST_DIR, 'fi/advertise/index.html')), 'Finnish /fi/advertise/ page is generated');
+
+const homeHtmlPath = path.join(DIST_DIR, 'index.html');
+if (fs.existsSync(homeHtmlPath)) {
+  const homeHtml = fs.readFileSync(homeHtmlPath, 'utf-8');
+  assert(homeHtml.includes('vercel-analytics') || homeHtml.includes('/_vercel/insights/script.js'), 'Home page wires Vercel Web Analytics');
+  assert(!homeHtml.includes('va.vercel-scripts.com'), 'Home HTML does not load the third-party analytics host');
+  assert(!homeHtml.includes('sponsored-slot'), 'Home page hides the sponsored slot when no sponsor is configured');
+  assert(homeHtml.includes('/advertise/'), 'Footer links to /advertise/');
+  assert(homeHtml.includes('"@type":"WebPage"') || homeHtml.includes('"@type": "WebPage"'), 'Home page has WebPage structured data');
+}
 
 const rssPath = path.join(DIST_DIR, 'rss.xml');
 assert(fs.existsSync(rssPath), 'rss.xml feed exists in dist/');
