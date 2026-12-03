@@ -25,6 +25,7 @@ import {
   type BreadcrumbItem,
   type FaqSchemaItem,
   type DatasetSchemaOptions,
+  type ReviewSchemaOptions,
 } from '../utils/schema';
 
 interface Props {
@@ -42,6 +43,7 @@ interface Props {
   };
   faqsSchema?: FaqSchemaItem[];
   datasetSchema?: DatasetSchemaOptions;
+  reviewSchema?: ReviewSchemaOptions;
   noindex?: boolean;
   dateModified?: string;
 }
@@ -58,6 +60,7 @@ const {
   articleSchema,
   faqsSchema,
   datasetSchema,
+  reviewSchema,
   noindex = false,
   dateModified,
 } = Astro.props;
@@ -104,6 +107,7 @@ const jsonLd = buildJsonLdGraph({
   article: articleSchema,
   faqs: faqsSchema,
   dataset: datasetSchema,
+  review: reviewSchema,
   dateModified,
 });
 

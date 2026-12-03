@@ -1,10 +1,13 @@
 ---
 import { SITE_NAME } from '../config';
+import platforms from '../data/platforms.json';
 import {
   AUDIENCE_SLUGS,
+  PLATFORM_SLUGS,
   getDictionary,
   getPagePath,
   getAudiencePath,
+  getPlatformPath,
   getAlternateLinks,
   type Lang,
   type PageKey,
@@ -107,13 +110,48 @@ const extras = NAV_EXTRAS[lang];
             </details>
           </li>
           <li>
-            <a
-              href={getPagePath(lang, 'compare')}
-              class="site-nav__link"
-              aria-current={isPlatformPage ? 'page' : undefined}
-            >
-              {extras.compare}
-            </a>
+            <details class="lang-menu nav-dropdown" id="platforms-menu-details">
+              <summary
+                class:list={[
+                  'site-nav__link',
+                  'nav-dropdown__summary',
+                  { 'site-nav__link--active': isPlatformPage },
+                ]}
+              >
+                <span>{extras.compare}</span>
+                <svg class="lang-menu__caret" viewBox="0 0 12 8" aria-hidden="true">
+                  <path d="M1 1.5L6 6.5L11 1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </summary>
+              <ul class="lang-menu__list nav-dropdown__list" aria-label={extras.compare}>
+                <li>
+                  <a
+                    href={getPagePath(lang, 'compare')}
+                    class="lang-menu__link"
+                    aria-current={page === 'compare' ? 'page' : undefined}
+                  >
+                    <span>{extras.compare}</span>
+                  </a>
+                </li>
+                {
+                  PLATFORM_SLUGS.map((slug) => {
+                    const platform = platforms.find((item) => item.slug === slug);
+                    const isCurrent = page === `platforms/${slug}`;
+                    return (
+                      <li>
+                        <a
+                          href={getPlatformPath(lang, slug)}
+                          class="lang-menu__link"
+                          aria-current={isCurrent ? 'page' : undefined}
+                        >
+                          <span>{platform?.name ?? slug}</span>
+                        </a>
+                      </li>
+                    );
+                  })
+                }
+              </ul>
+            </details>
           </li>
           <li>
             <a

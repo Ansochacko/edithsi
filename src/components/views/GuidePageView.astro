@@ -7,6 +7,7 @@ import platforms from '../../data/platforms.json';
 import { getGuidePageContent, getPayIndexPageContent, type GuideSlug } from '../../data/hubPagesContent';
 import { getComparePageContent } from '../../data/platformContent';
 import {
+  AUDIENCE_SLUGS,
   PLATFORM_SLUGS,
   getDictionary,
   getPagePath,
@@ -197,6 +198,24 @@ const ui = UI_LABELS[lang];
             {ui.hubLinkPrefix} {hubLabel} →
           </a>
         </li>
+        {
+          AUDIENCE_SLUGS.filter((aud) => aud !== hubAudienceSlug).map((aud) => (
+            <li>
+              <a href={getAudiencePath(lang, aud)} class="related-card-link">
+                {t.audiences[aud].label} →
+              </a>
+            </li>
+          ))
+        }
+        {
+          lang !== 'fi' && (
+            <li>
+              <a href={getPagePath('fi', 'home')} class="related-card-link">
+                Suomi →
+              </a>
+            </li>
+          )
+        }
         <li>
           <a href={getPagePath(lang, 'compare')} class="related-card-link">
             {comparePage.h1} →
