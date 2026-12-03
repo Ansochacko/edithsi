@@ -5,10 +5,13 @@ import AuthorBox from '../AuthorBox.astro';
 import platforms from '../../data/platforms.json';
 import rolesRaw from '../../data/roles.json';
 import { CHECKED_ON, buildGoUrl, buildMicro1GoUrl } from '../../config';
-import { getPlatformPageContent } from '../../data/platformContent';
+import { getComparePageContent, getPlatformPageContent } from '../../data/platformContent';
+import { getGuidePageContent, getPayIndexPageContent } from '../../data/hubPagesContent';
 import {
+  GUIDE_SLUGS,
   PLATFORM_SLUGS,
   getDictionary,
+  getGuidePath,
   getPagePath,
   getPlatformPath,
   getAudiencePath,
@@ -26,6 +29,8 @@ const { lang, slug } = Astro.props;
 const t = getDictionary(lang);
 const platform = platforms.find((p) => p.slug === slug)!;
 const content = getPlatformPageContent(lang, slug);
+const comparePage = getComparePageContent(lang);
+const payIndexPage = getPayIndexPageContent(lang);
 const isMercor = slug === 'mercor';
 const isMicro1 = slug === 'micro1';
 
@@ -532,14 +537,24 @@ const ui = UI_LABELS[lang];
       <ul class="related-links-grid">
         <li>
           <a href={getPagePath(lang, 'compare')} class="related-card-link">
-            Compare All 6 Platforms →
+            {comparePage.h1} →
           </a>
         </li>
         <li>
           <a href={getPagePath(lang, 'pay-index')} class="related-card-link">
-            Edithsi AI Work Pay Index (CSV) →
+            {payIndexPage.h1} →
           </a>
         </li>
+        {GUIDE_SLUGS.map((guideSlug) => {
+          const guide = getGuidePageContent(lang, guideSlug);
+          return (
+            <li>
+              <a href={getGuidePath(lang, guideSlug)} class="related-card-link">
+                {guide.h1} →
+              </a>
+            </li>
+          );
+        })}
         {PLATFORM_SLUGS.filter((s) => s !== slug).map((otherSlug) => {
           const other = platforms.find((p) => p.slug === otherSlug)!;
           return (

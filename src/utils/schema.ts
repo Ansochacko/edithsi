@@ -40,6 +40,7 @@ export interface SchemaOptions {
   };
   faqs?: FaqSchemaItem[];
   dataset?: DatasetSchemaOptions;
+  dateModified?: string;
 }
 
 const AUTHOR_JOB_TITLES: Record<Lang, string> = {
@@ -64,11 +65,45 @@ export function buildJsonLdGraph(opts: SchemaOptions): Record<string, unknown> {
     description: ORGANIZATION_DESCRIPTION,
     sameAs: [...SAME_AS_URLS],
     founder: { '@id': personId },
-    contactPoint: {
-      '@type': 'ContactPoint',
-      email: OPERATOR.email,
-      contactType: 'editorial and data inquiries',
+    logo: {
+      '@type': 'ImageObject',
+      url: `${SITE_URL}/favicon.svg`,
     },
+    contactPoint: [
+      {
+        '@type': 'ContactPoint',
+        email: OPERATOR.email,
+        contactType: 'editorial and data inquiries',
+        availableLanguage: ['en', 'fi', 'sv', 'de', 'fr', 'es'],
+      },
+      {
+        '@type': 'ContactPoint',
+        email: OPERATOR.email,
+        contactType: 'advertising',
+        url: `${SITE_URL}/advertise/`,
+        availableLanguage: ['en', 'fi', 'sv', 'de', 'fr', 'es'],
+      },
+    ],
+  };
+
+  const pageModified = opts.dateModified || opts.article?.dateModified || CHECKED_ON;
+  const webPageId = `${opts.canonicalUrl}#webpage`;
+
+  const webPageNode = {
+    '@type': 'WebPage',
+    '@id': webPageId,
+    url: opts.canonicalUrl,
+    name: opts.title,
+    description: opts.description,
+    inLanguage: opts.lang,
+    isPartOf: { '@id': websiteId },
+    publisher: { '@id': orgId },
+    breadcrumb: { '@id': `${opts.canonicalUrl}#breadcrumb` },
+    primaryImageOfPage: {
+      '@type': 'ImageObject',
+      url: opts.ogImageUrl,
+    },
+    dateModified: pageModified,
   };
 
   const personNode = {
@@ -115,6 +150,7 @@ export function buildJsonLdGraph(opts: SchemaOptions): Record<string, unknown> {
     organizationNode,
     websiteNode,
     personNode,
+    webPageNode,
     breadcrumbNode,
   ];
 
@@ -130,10 +166,7 @@ export function buildJsonLdGraph(opts: SchemaOptions): Record<string, unknown> {
       datePublished: opts.article.datePublished || CHECKED_ON,
       dateModified: opts.article.dateModified || CHECKED_ON,
       image: opts.ogImageUrl,
-      mainEntityOfPage: {
-        '@type': 'WebPage',
-        '@id': opts.canonicalUrl,
-      },
+      mainEntityOfPage: { '@id': webPageId },
     });
   }
 

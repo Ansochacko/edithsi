@@ -9,6 +9,7 @@ import {
   getDictionary,
   type Lang,
 } from '../../i18n';
+import { getAdvertiseContent } from '../../data/advertiseContent';
 import { getAudiencePageContent } from '../../data/audiencePages';
 import { getPlatformPageContent, getComparePageContent } from '../../data/platformContent';
 import {
@@ -91,6 +92,15 @@ export const getStaticPaths: GetStaticPaths = () => {
         adStamp: t.adStamp,
       });
     }
+
+    const advertise = getAdvertiseContent(lang);
+    items.push({
+      id: `advertise-${lang}`,
+      lang,
+      title: advertise.h1,
+      eyebrow: advertise.eyebrow,
+      adStamp: t.adStamp,
+    });
 
     // Compare, Pay Index, Survey, Glossary
     const compare = getComparePageContent(lang);

@@ -245,19 +245,19 @@
   },
   "privacyPage": {
     "metaTitle": "Datenschutzerklärung (Ohne Cookies) — Edithsi",
-    "metaDescription": "Datenschutz bei Edithsi: keine Erhebung personenbezogener Daten, keine Cookies, keine Analyse-Tools und kurze Serverprotokolle bei Vercel Inc.",
+    "metaDescription": "Datenschutz bei Edithsi: keine Cookies, keine Konten, cookielose Vercel Web Analytics und kurze Serverprotokolle bei Vercel Inc.",
     "eyebrow": "Datenschutz",
     "title": "Datenschutzerklärung",
     "lastUpdatedLabel": "Zuletzt aktualisiert",
-    "intro": "Ich habe Edithsi als rein statische Informationsseite entwickelt. Ich erhebe keine personenbezogenen Daten, setze keine Cookies und verwende keine Analyse-Software.",
+    "intro": "Ich habe Edithsi als rein statische Informationsseite entwickelt. Ich erhebe keine Konten oder Formulardaten und setze keine Cookies.",
     "sections": [
       {
         "heading": "1. Verantwortlicher",
         "body": "Verantwortlicher für diese Website ist {name}, ansässig in {city}, erreichbar unter {email}."
       },
       {
-        "heading": "2. Keine Datenerhebung, keine Cookies, keine Analyse",
-        "body": "Auf dieser Website werden keine personenbezogenen Daten erhoben. Es gibt keine Benutzerkonten, Kontaktformulare, Cookies, Analyse-Skripte oder Tracking-Pixel."
+        "heading": "2. Keine Konten, keine Formulare, keine Cookies",
+        "body": "Ich erhebe keine personenbezogenen Daten über Konten oder Formulare und setze keine Cookies oder Werbe-Pixel. Ich nutze Vercel Web Analytics, ein cookieloses Messwerkzeug des Hosts Vercel Inc. Es erfasst aggregierte Seitenaufrufe (Pfad, Referrer sowie grobe Geräte- und Landessignale), damit ich sehe, welche Ratgeber gelesen werden. Es identifiziert Sie nicht und verfolgt Sie nicht auf andere Websites."
       },
       {
         "heading": "3. Hosting und Sicherheits-Serverprotokolle (Vercel Inc.)",
@@ -291,7 +291,7 @@
       },
       {
         "heading": "Offenlegung von Werbung und Empfehlungslinks",
-        "body": "Die Seiten dieser Website enthalten Empfehlungslinks (Referral-Links) zu Mercor und micro1 und stellen kommerzielle Werbung dar. Wenn Sie über einen solchen Link zu einer Plattform wechseln und beauftragt werden, erhalte ich möglicherweise einen Empfehlungsbonus, ohne dass Ihnen Kosten entstehen."
+        "body": "Die Seiten dieser Website enthalten Empfehlungslinks (Referral-Links) zu Mercor und micro1 und stellen kommerzielle Werbung dar. Wenn Sie über einen solchen Link zu einer Plattform wechseln und beauftragt werden, erhalte ich möglicherweise einen Empfehlungsbonus, ohne dass Ihnen Kosten entstehen. Eine gebuchte Sponsoring-Platzierung erscheint ausschließlich in einem mit Gesponsert und WERBUNG gekennzeichneten Feld. Sie verändert weder die Vergleichstabellen noch den Honorar-Index."
       },
       {
         "heading": "Stand der zusammengefassten Rollen- und Vergütungsangaben",

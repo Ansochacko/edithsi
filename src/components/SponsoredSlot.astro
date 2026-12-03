@@ -1,0 +1,63 @@
+---
+import { SPONSORS, selectSponsors, type SponsorPlacement } from '../data/sponsors';
+import { getDictionary, type AudienceSlug, type Lang } from '../i18n';
+
+interface Props {
+  lang: Lang;
+  placement: SponsorPlacement;
+  audience?: AudienceSlug;
+}
+
+const { lang, placement, audience } = Astro.props;
+const t = getDictionary(lang);
+const sponsors = selectSponsors(SPONSORS, { placement, lang, audience });
+
+const SPONSORED_WORD: Record<Lang, string> = {
+  en: 'Sponsored',
+  fi: 'Sponsoroitu',
+  sv: 'Sponsrad',
+  de: 'Gesponsert',
+  fr: 'Sponsorisé',
+  es: 'Patrocinado',
+};
+
+const sponsoredWord = SPONSORED_WORD[lang];
+---
+
+{
+  sponsors.map((sponsor) => {
+    const external = /^https?:\/\//i.test(sponsor.url);
+    return (
+      <aside
+        class="sponsored-slot"
+        data-placement={placement}
+        aria-label={`${sponsoredWord} · ${t.adStamp}`}
+      >
+        <p class="sponsored-slot__marks">
+          <span class="ad-stamp-badge">{sponsoredWord}</span>
+          <span class="ad-stamp-badge">{t.adStamp}</span>
+        </p>
+        <a
+          class="sponsored-slot__link"
+          href={sponsor.url}
+          rel={external ? 'sponsored noopener noreferrer' : 'sponsored'}
+          target={external ? '_blank' : undefined}
+        >
+          {sponsor.logoSrc && (
+            <img
+              class="sponsored-slot__logo"
+              src={sponsor.logoSrc}
+              alt={sponsor.logoAlt ?? ''}
+              width="40"
+              height="40"
+            />
+          )}
+          <span class="sponsored-slot__copy">
+            <span class="sponsored-slot__name">{sponsor.name}</span>
+            <span class="sponsored-slot__desc">{sponsor.description[lang]}</span>
+          </span>
+        </a>
+      </aside>
+    );
+  })
+}

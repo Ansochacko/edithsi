@@ -244,19 +244,19 @@
   },
   "privacyPage": {
     "metaTitle": "Privacy Notice (No Cookies) — Edithsi",
-    "metaDescription": "Privacy policy for Edithsi: zero personal data collected, no cookies, no analytics, and short-term Vercel Inc. security server logs.",
+    "metaDescription": "Privacy policy for Edithsi: no cookies, no accounts, cookieless Vercel Web Analytics, and short-term Vercel Inc. security server logs.",
     "eyebrow": "Data Protection & Privacy",
     "title": "Privacy notice",
     "lastUpdatedLabel": "Last updated",
-    "intro": "I built Edithsi as a static informational guide that respects your privacy by default. I do not collect personal data, set cookies, or run analytics.",
+    "intro": "I built Edithsi as a static informational guide that respects your privacy by default. I do not collect accounts or contact-form data, and I do not set cookies.",
     "sections": [
       {
         "heading": "1. Data controller",
         "body": "The data controller for this website is {name}, based in {city}, reachable at {email}."
       },
       {
-        "heading": "2. No personal data collection, cookies, or analytics",
-        "body": "I do not collect personal data on this website. There are no user accounts, contact forms, cookies, analytics scripts, or tracking pixels."
+        "heading": "2. No accounts, contact forms, or cookies",
+        "body": "I do not collect personal data through accounts or forms, and I do not set cookies or advertising pixels. I use Vercel Web Analytics, a cookieless measurement tool from the host Vercel Inc. It records aggregated page views (page path, referrer, and coarse device and country signals) so I can see which guides are used. It does not identify you, and it does not follow you across other sites."
       },
       {
         "heading": "3. Hosting and short-term security server logs",
@@ -290,7 +290,7 @@
       },
       {
         "heading": "Advertising and referral link disclosure",
-        "body": "Pages on this website contain referral links to Mercor and micro1 and constitute commercial advertising. If you follow a referral link from this site and are hired or contract on a project, I may earn a referral bonus at no cost to you."
+        "body": "Pages on this website contain referral links to Mercor and micro1 and constitute commercial advertising. If you follow a referral link from this site and are hired or contract on a project, I may earn a referral bonus at no cost to you. A booked sponsorship, when one exists, appears only in a slot labelled Sponsored and AD. It does not change the comparison tables or the pay index."
       },
       {
         "heading": "Accuracy of role and pay summaries",

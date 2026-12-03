@@ -17,7 +17,14 @@ export default defineConfig({
   integrations: [
     sitemap({
       lastmod: new Date('2026-11-05T00:00:00.000Z'),
-      filter: (page) => !page.includes('/go/'),
+      filter: (page) => {
+        const path = new URL(page).pathname;
+        if (path.includes('/go/')) return false;
+        if (path.includes('/og/')) return false;
+        if (path === '/404' || path === '/404/' || path.endsWith('/404/')) return false;
+        if (path.endsWith('/rss.xml') || path.endsWith('/sitemap.xml')) return false;
+        return true;
+      },
       i18n: {
         defaultLocale: 'en',
         locales: {

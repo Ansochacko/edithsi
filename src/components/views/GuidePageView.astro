@@ -2,11 +2,16 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import FaqList from '../FaqList.astro';
 import AuthorBox from '../AuthorBox.astro';
-import { getGuidePageContent, type GuideSlug } from '../../data/hubPagesContent';
+import SponsoredSlot from '../SponsoredSlot.astro';
+import platforms from '../../data/platforms.json';
+import { getGuidePageContent, getPayIndexPageContent, type GuideSlug } from '../../data/hubPagesContent';
+import { getComparePageContent } from '../../data/platformContent';
 import {
+  PLATFORM_SLUGS,
   getDictionary,
   getPagePath,
   getGuidePath,
+  getPlatformPath,
   getAudiencePath,
   type AudienceSlug,
   type Lang,
@@ -20,6 +25,10 @@ interface Props {
 const { lang, slug } = Astro.props;
 const t = getDictionary(lang);
 const content = getGuidePageContent(lang, slug);
+const comparePage = getComparePageContent(lang);
+const payIndexPage = getPayIndexPageContent(lang);
+const showFinlandServices =
+  slug === 'taxes-toiminimi-yel-finland' || slug === 'unemployment-benefits-ai-work';
 
 const hubAudienceSlug = (content.hubSlug.replace(/^\/for\/|\/$/g, '') || 'general') as AudienceSlug;
 const hubUrl = getAudiencePath(lang, hubAudienceSlug);
@@ -108,6 +117,7 @@ const ui = UI_LABELS[lang];
       <div class="direct-answer-box">
         <p class="direct-answer-box__text">{content.directAnswer}</p>
       </div>
+      {showFinlandServices && <SponsoredSlot lang={lang} placement="finland-services" />}
     </div>
   </section>
 
@@ -189,14 +199,24 @@ const ui = UI_LABELS[lang];
         </li>
         <li>
           <a href={getPagePath(lang, 'compare')} class="related-card-link">
-            Compare 6 AI-Training Platforms →
+            {comparePage.h1} →
           </a>
         </li>
         <li>
           <a href={getPagePath(lang, 'pay-index')} class="related-card-link">
-            Edithsi AI Work Pay Index (Dataset & CSV) →
+            {payIndexPage.h1} →
           </a>
         </li>
+        {PLATFORM_SLUGS.map((platformSlug) => {
+          const platform = platforms.find((item) => item.slug === platformSlug);
+          return (
+            <li>
+              <a href={getPlatformPath(lang, platformSlug)} class="related-card-link">
+                {platform?.name ?? platformSlug} →
+              </a>
+            </li>
+          );
+        })}
         {content.relatedGuides.map((relSlug) => {
           const relContent = getGuidePageContent(lang, relSlug);
           return (
