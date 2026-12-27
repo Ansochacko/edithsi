@@ -59,7 +59,7 @@ const CONTENT: Record<Lang, AdvertiseContent> = {
     placementsIntro:
       'Four first-party slots are available. Each one is a static block on this site, labelled Sponsored and AD. There is no third-party ad script.',
     availabilityNote:
-      'None of these placements is booked by an outside sponsor. The homepage and the profession hubs show an ad for Operor, my own business, and two open spots at $80 each for 1 month.',
+      'None of these placements is booked by an outside sponsor. The homepage and the profession hubs show an ad for Acrior, my own business, and two open spots at $80 each for 1 month.',
     placements: [
       {
         id: 'featured-platform',
@@ -136,7 +136,7 @@ const CONTENT: Record<Lang, AdvertiseContent> = {
     placementsIntro:
       'Tarjolla on neljä oman sivuston paikkaa. Jokainen on staattinen lohko, jossa lukee Sponsoroitu ja MAINOS. Kolmannen osapuolen mainosskriptiä ei ole.',
     availabilityNote:
-      'Ulkopuolinen sponsori ei ole varannut yhtään paikkaa. Etusivulla ja ammattialasivuilla näkyy oman yritykseni Operorin mainos ja kaksi vapaata paikkaa, 80 dollaria kappale kuukaudeksi.',
+      'Ulkopuolinen sponsori ei ole varannut yhtään paikkaa. Etusivulla ja ammattialasivuilla näkyy oman yritykseni Acriorin mainos ja kaksi vapaata paikkaa, 80 dollaria kappale kuukaudeksi.',
     placements: [
       {
         id: 'featured-platform',
@@ -213,7 +213,7 @@ const CONTENT: Record<Lang, AdvertiseContent> = {
     placementsIntro:
       'Fyra egna platser finns. Var och en är ett statiskt block märkt Sponsrad och REKLAM. Ingen annonsskript från tredje part laddas.',
     availabilityNote:
-      'Ingen placering är bokad av en extern sponsor. Startsidan och yrkessidorna visar en annons för Operor, mitt eget företag, och två lediga platser för 80 dollar styck för en månad.',
+      'Ingen placering är bokad av en extern sponsor. Startsidan och yrkessidorna visar en annons för Acrior, mitt eget företag, och två lediga platser för 80 dollar styck för en månad.',
     placements: [
       {
         id: 'featured-platform',
@@ -290,7 +290,7 @@ const CONTENT: Record<Lang, AdvertiseContent> = {
     placementsIntro:
       'Vier eigene Plätze sind buchbar. Jeder ist ein statischer Block mit der Kennzeichnung Gesponsert und WERBUNG. Es gibt kein Anzeigenskript eines Dritten.',
     availabilityNote:
-      'Keiner dieser Plätze ist von einem externen Sponsor gebucht. Die Startseite und die Berufsseiten zeigen eine Anzeige für Operor, mein eigenes Unternehmen, und zwei freie Plätze für je 80 US-Dollar für einen Monat.',
+      'Keiner dieser Plätze ist von einem externen Sponsor gebucht. Die Startseite und die Berufsseiten zeigen eine Anzeige für Acrior, mein eigenes Unternehmen, und zwei freie Plätze für je 80 US-Dollar für einen Monat.',
     placements: [
       {
         id: 'featured-platform',
@@ -367,7 +367,7 @@ const CONTENT: Record<Lang, AdvertiseContent> = {
     placementsIntro:
       'Quatre emplacements internes sont proposés. Chacun est un bloc statique marqué Sponsorisé et PUBLICITÉ. Aucun script publicitaire tiers n’est chargé.',
     availabilityNote:
-      'Aucun de ces emplacements n’est réservé par un sponsor externe. La page d’accueil et les pages métiers affichent une publicité pour Operor, ma propre entreprise, et deux espaces libres à 80 dollars chacun pour un mois.',
+      'Aucun de ces emplacements n’est réservé par un sponsor externe. La page d’accueil et les pages métiers affichent une publicité pour Acrior, ma propre entreprise, et deux espaces libres à 80 dollars chacun pour un mois.',
     placements: [
       {
         id: 'featured-platform',
@@ -444,7 +444,7 @@ const CONTENT: Record<Lang, AdvertiseContent> = {
     placementsIntro:
       'Hay cuatro espacios propios. Cada uno es un bloque estático marcado como Patrocinado y PUBLICIDAD. No se carga ningún script de anuncios de terceros.',
     availabilityNote:
-      'Ningún patrocinador externo ha reservado estos espacios. La página de inicio y las páginas de profesiones muestran un anuncio de Operor, mi propia empresa, y dos espacios libres a 80 dólares cada uno por un mes.',
+      'Ningún patrocinador externo ha reservado estos espacios. La página de inicio y las páginas de profesiones muestran un anuncio de Acrior, mi propia empresa, y dos espacios libres a 80 dólares cada uno por un mes.',
     placements: [
       {
         id: 'featured-platform',
