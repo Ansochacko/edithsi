@@ -3,8 +3,9 @@ import type { AudienceSlug, Lang } from '../i18n';
 /**
  * First-party sponsorship inventory.
  *
- * Leave `SPONSORS` empty until a placement is booked. `SponsoredSlot` renders
- * nothing when no entry matches, so live pages do not show empty ad boxes.
+ * Leave `SPONSORS` empty until a placement is booked. Until then `SponsoredSlot`
+ * shows the house ad and two open spots on the homepage and the profession hubs,
+ * and nothing on the pay index and the Finland guides.
  * Logos must be static files on this origin (for example `/sponsors/name.svg`).
  * The content security policy allows images only from 'self'.
  */

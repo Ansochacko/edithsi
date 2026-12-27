@@ -2176,6 +2176,17 @@ a.filter-pill:hover {
   color: var(--text-secondary);
 }
 
+.house-ads { margin-top: var(--space-6); }
+.house-ads .sponsored-slot { margin-top: 0; }
+.house-ad { display: flex; flex-wrap: wrap; gap: var(--space-4); align-items: center; }
+.house-ad .sponsored-slot__copy { flex: 1 1 240px; }
+.house-ad__video { width: 220px; max-width: 100%; height: auto; border-radius: var(--radius-sm); }
+.house-ad__cta { font-size: var(--text-sm); font-weight: 700; }
+.house-ad__owner { font-size: 0.75rem; color: var(--text-secondary); }
+.house-ads__open { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--space-3); margin-top: var(--space-3); }
+.house-ads__spot { display: flex; flex-direction: column; gap: var(--space-1); padding: var(--space-4); border: 1px dashed var(--warning-border); border-radius: var(--radius-sm); color: inherit; text-decoration: none; }
+.house-ads__spot:hover { border-color: var(--accent-text); text-decoration: none; }
+
 /* --- Strict CSP Utility Classes (Eliminate inline style attributes) --- */
 .mt-space-6 { margin-top: var(--space-6); }
 .mt-space-8 { margin-top: var(--space-8); }

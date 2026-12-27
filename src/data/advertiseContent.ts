@@ -59,7 +59,7 @@ const CONTENT: Record<Lang, AdvertiseContent> = {
     placementsIntro:
       'Four first-party slots are available. Each one is a static block on this site, labelled Sponsored and AD. There is no third-party ad script.',
     availabilityNote:
-      'None of these placements is booked. Empty slots stay hidden, so the live pages do not show blank ad boxes.',
+      'None of these placements is booked by an outside sponsor. The homepage and the profession hubs show an ad for Operor, my own business, and two open spots at $80 each.',
     placements: [
       {
         id: 'featured-platform',
@@ -101,8 +101,8 @@ const CONTENT: Record<Lang, AdvertiseContent> = {
         body: 'A sponsor cannot change a row in the comparison table or a number in the pay index. Those pages cite official public listings and the date they were checked.',
       },
       {
-        title: 'Empty slots stay hidden',
-        body: 'If a placement has no sponsor, the page renders no box, no placeholder, and no “your ad here” gap.',
+        title: 'Open spots are marked',
+        body: 'On the homepage and the profession hubs, a free spot says “Your ad here” and links to this page. The pay index and the Finland guides show no box until a sponsor books them.',
       },
       {
         title: 'First-party assets only',
@@ -136,7 +136,7 @@ const CONTENT: Record<Lang, AdvertiseContent> = {
     placementsIntro:
       'Tarjolla on neljä oman sivuston paikkaa. Jokainen on staattinen lohko, jossa lukee Sponsoroitu ja MAINOS. Kolmannen osapuolen mainosskriptiä ei ole.',
     availabilityNote:
-      'Yhtään paikkaa ei ole varattu. Tyhjät paikat pysyvät piilossa, joten sivuilla ei näy tyhjiä mainoslaatikoita.',
+      'Ulkopuolinen sponsori ei ole varannut yhtään paikkaa. Etusivulla ja ammattialasivuilla näkyy oman yritykseni Operorin mainos ja kaksi vapaata paikkaa, 80 dollaria kappale.',
     placements: [
       {
         id: 'featured-platform',
@@ -178,8 +178,8 @@ const CONTENT: Record<Lang, AdvertiseContent> = {
         body: 'Sponsori ei voi muuttaa vertailutaulukon riviä eikä palkkioindeksin lukua. Sivut viittaavat virallisiin julkisiin ilmoituksiin ja tarkistuspäivään.',
       },
       {
-        title: 'Tyhjät paikat pysyvät piilossa',
-        body: 'Jos paikalla ei ole sponsoria, sivulle ei piirry laatikkoa, paikanvaraajaa eikä tyhjää mainosaukkoa.',
+        title: 'Vapaat paikat on merkitty',
+        body: 'Etusivulla ja ammattialasivuilla vapaassa paikassa lukee ”Sinun mainoksesi tähän”, ja se johtaa tälle sivulle. Palkkioindeksissä ja Suomi-oppaissa ei näy laatikkoa ennen varausta.',
       },
       {
         title: 'Vain sivuston omat aineistot',
@@ -213,7 +213,7 @@ const CONTENT: Record<Lang, AdvertiseContent> = {
     placementsIntro:
       'Fyra egna platser finns. Var och en är ett statiskt block märkt Sponsrad och REKLAM. Ingen annonsskript från tredje part laddas.',
     availabilityNote:
-      'Ingen placering är bokad. Tomma platser förblir dolda, så de publicerade sidorna visar inga tomma annonsrutor.',
+      'Ingen placering är bokad av en extern sponsor. Startsidan och yrkessidorna visar en annons för Operor, mitt eget företag, och två lediga platser för 80 dollar styck.',
     placements: [
       {
         id: 'featured-platform',
@@ -255,8 +255,8 @@ const CONTENT: Record<Lang, AdvertiseContent> = {
         body: 'En sponsor kan inte ändra en rad i jämförelsen eller en siffra i ersättningsindexet. De sidorna citerar officiella offentliga annonser och kontroll-datumet.',
       },
       {
-        title: 'Tomma platser förblir dolda',
-        body: 'Om en placering saknar sponsor ritas ingen ruta, ingen platshållare och inget tomt annonsgap.',
+        title: 'Lediga platser är markerade',
+        body: 'På startsidan och yrkessidorna står det ”Din annons här” på en ledig plats, med länk till den här sidan. Ersättningsindexet och Finlandsguiderna visar ingen ruta förrän en sponsor har bokat.',
       },
       {
         title: 'Bara egna filer',
@@ -290,7 +290,7 @@ const CONTENT: Record<Lang, AdvertiseContent> = {
     placementsIntro:
       'Vier eigene Plätze sind buchbar. Jeder ist ein statischer Block mit der Kennzeichnung Gesponsert und WERBUNG. Es gibt kein Anzeigenskript eines Dritten.',
     availabilityNote:
-      'Keiner dieser Plätze ist gebucht. Leere Plätze bleiben ausgeblendet, deshalb zeigen die live geschalteten Seiten keine leeren Anzeigenkästen.',
+      'Keiner dieser Plätze ist von einem externen Sponsor gebucht. Die Startseite und die Berufsseiten zeigen eine Anzeige für Operor, mein eigenes Unternehmen, und zwei freie Plätze für je 80 US-Dollar.',
     placements: [
       {
         id: 'featured-platform',
@@ -332,8 +332,8 @@ const CONTENT: Record<Lang, AdvertiseContent> = {
         body: 'Ein Sponsor kann keine Zeile in der Vergleichstabelle und keine Zahl im Honorar-Index ändern. Diese Seiten zitieren öffentliche Originalanzeigen und das Prüfdatum.',
       },
       {
-        title: 'Leere Plätze bleiben ausgeblendet',
-        body: 'Ohne Sponsor erscheint kein Kasten, kein Platzhalter und keine leere Anzeigenlücke.',
+        title: 'Freie Plätze sind gekennzeichnet',
+        body: 'Auf der Startseite und den Berufsseiten steht an einem freien Platz „Ihre Anzeige hier“ mit Link auf diese Seite. Der Honorar-Index und die Finnland-Ratgeber zeigen ohne Buchung keinen Kasten.',
       },
       {
         title: 'Nur eigene Dateien',
@@ -367,7 +367,7 @@ const CONTENT: Record<Lang, AdvertiseContent> = {
     placementsIntro:
       'Quatre emplacements internes sont proposés. Chacun est un bloc statique marqué Sponsorisé et PUBLICITÉ. Aucun script publicitaire tiers n’est chargé.',
     availabilityNote:
-      'Aucun de ces emplacements n’est réservé. Les emplacements vides restent masqués : les pages en ligne n’affichent pas de cadre publicitaire vide.',
+      'Aucun de ces emplacements n’est réservé par un sponsor externe. La page d’accueil et les pages métiers affichent une publicité pour Operor, ma propre entreprise, et deux espaces libres à 80 dollars chacun.',
     placements: [
       {
         id: 'featured-platform',
@@ -409,8 +409,8 @@ const CONTENT: Record<Lang, AdvertiseContent> = {
         body: 'Un sponsor ne peut pas modifier une ligne du comparatif ni un chiffre de l’indice. Ces pages citent les annonces publiques officielles et la date de vérification.',
       },
       {
-        title: 'Les emplacements vides restent masqués',
-        body: 'Sans sponsor, la page n’affiche ni cadre, ni espace réservé, ni trou « votre publicité ici ».',
+        title: 'Les espaces libres sont signalés',
+        body: 'Sur la page d’accueil et les pages métiers, un espace libre porte la mention « Votre publicité ici » et renvoie à cette page. L’indice des tarifs et les guides Finlande n’affichent aucun cadre avant réservation.',
       },
       {
         title: 'Fichiers hébergés ici seulement',
@@ -444,7 +444,7 @@ const CONTENT: Record<Lang, AdvertiseContent> = {
     placementsIntro:
       'Hay cuatro espacios propios. Cada uno es un bloque estático marcado como Patrocinado y PUBLICIDAD. No se carga ningún script de anuncios de terceros.',
     availabilityNote:
-      'Ninguno de estos espacios está reservado. Los espacios vacíos permanecen ocultos, así que las páginas publicadas no muestran cajas de anuncio en blanco.',
+      'Ningún patrocinador externo ha reservado estos espacios. La página de inicio y las páginas de profesiones muestran un anuncio de Operor, mi propia empresa, y dos espacios libres a 80 dólares cada uno.',
     placements: [
       {
         id: 'featured-platform',
@@ -486,8 +486,8 @@ const CONTENT: Record<Lang, AdvertiseContent> = {
         body: 'Un patrocinador no puede cambiar una fila de la comparativa ni una cifra del índice. Esas páginas citan anuncios públicos oficiales y la fecha de verificación.',
       },
       {
-        title: 'Los espacios vacíos permanecen ocultos',
-        body: 'Si no hay patrocinador, la página no dibuja caja, ni marcador de posición, ni un hueco de anuncio vacío.',
+        title: 'Los espacios libres están señalados',
+        body: 'En la página de inicio y las páginas de profesiones, un espacio libre dice «Su anuncio aquí» y enlaza a esta página. El índice salarial y las guías de Finlandia no muestran ninguna caja hasta que se reserve.',
       },
       {
         title: 'Solo archivos de este sitio',

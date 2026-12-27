@@ -1,4 +1,5 @@
 ---
+import HouseAds from './HouseAds.astro';
 import { SPONSORS, selectSponsors, type SponsorPlacement } from '../data/sponsors';
 import { getDictionary, type AudienceSlug, type Lang } from '../i18n';
 
@@ -22,7 +23,10 @@ const SPONSORED_WORD: Record<Lang, string> = {
 };
 
 const sponsoredWord = SPONSORED_WORD[lang];
+const showHouseAds = sponsors.length === 0 && (placement === 'featured-platform' || placement === 'profession-hub');
 ---
+
+{showHouseAds && <HouseAds lang={lang} />}
 
 {
   sponsors.map((sponsor) => {

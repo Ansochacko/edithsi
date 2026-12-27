@@ -1,0 +1,96 @@
+---
+// The owner's own ad and two open spots. Shown on the homepage and the profession hubs while they have no sponsor.
+// sv, de, fr, and es copy: NEEDS NATIVE REVIEW, like the rest of the site.
+import { getDictionary, getPagePath, type Lang } from '../i18n';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const COPY: Record<Lang, Record<'text' | 'cta' | 'owner' | 'openName' | 'openText' | 'space' | 'video', string>> = {
+  en: {
+    text: "Is your dev bill too big? Operor finds remote developers and testers for small software companies.",
+    cta: "Message Operor on LinkedIn",
+    owner: "Edithsi and Operor have the same owner. This ad is not part of the guides, the comparison or the pay index.",
+    openName: "Your ad here",
+    openText: "$80 per spot. Contact me to book it",
+    space: "Ad space",
+    video: "Operor advertisement video, 16 seconds",
+  },
+  fi: {
+    text: "Onko kehityslaskusi liian suuri? Operor etsii etäkehittäjiä ja testaajia pienille ohjelmistoyrityksille.",
+    cta: "Lähetä Operorille viesti LinkedInissä",
+    owner: "Edithsillä ja Operorilla on sama omistaja. Mainos ei ole osa oppaita, vertailua tai palkkioindeksiä.",
+    openName: "Sinun mainoksesi tähän",
+    openText: "80 dollaria paikalta. Varaa ottamalla yhteyttä",
+    space: "Mainospaikka",
+    video: "Operorin mainosvideo, 16 sekuntia",
+  },
+  sv: {
+    text: "Är din utvecklingsnota för hög? Operor hittar utvecklare och testare på distans åt små mjukvaruföretag.",
+    cta: "Skriv till Operor på LinkedIn",
+    owner: "Edithsi och Operor har samma ägare. Annonsen ingår inte i guiderna, jämförelsen eller ersättningsindexet.",
+    openName: "Din annons här",
+    openText: "80 dollar per plats. Kontakta mig för att boka",
+    space: "Annonsplats",
+    video: "Operors reklamfilm, 16 sekunder",
+  },
+  de: {
+    text: "Sind Ihre Entwicklungskosten zu hoch? Operor findet Remote-Entwickler und -Tester für kleine Softwarefirmen.",
+    cta: "Operor auf LinkedIn schreiben",
+    owner: "Edithsi und Operor haben denselben Eigentümer. Diese Anzeige gehört nicht zu den Ratgebern, dem Vergleich oder dem Honorar-Index.",
+    openName: "Ihre Anzeige hier",
+    openText: "80 US-Dollar pro Platz. Zum Buchen Kontakt aufnehmen",
+    space: "Anzeigenplatz",
+    video: "Werbevideo von Operor, 16 Sekunden",
+  },
+  fr: {
+    text: "Votre facture de développement est trop élevée ? Operor trouve des développeurs et testeurs à distance pour les petites sociétés de logiciels.",
+    cta: "Écrire à Operor sur LinkedIn",
+    owner: "Edithsi et Operor ont le même propriétaire. Cette publicité ne fait pas partie des guides, du comparatif ni de l’indice des tarifs.",
+    openName: "Votre publicité ici",
+    openText: "80 dollars par espace. Contactez-moi pour réserver",
+    space: "Espace publicitaire",
+    video: "Vidéo publicitaire d’Operor, 16 secondes",
+  },
+  es: {
+    text: "¿Su factura de desarrollo es demasiado alta? Operor encuentra desarrolladores y testers remotos para pequeñas empresas de software.",
+    cta: "Escribir a Operor en LinkedIn",
+    owner: "Edithsi y Operor tienen el mismo propietario. Este anuncio no forma parte de las guías, la comparativa ni el índice salarial.",
+    openName: "Su anuncio aquí",
+    openText: "80 dólares por espacio. Contácteme para reservarlo",
+    space: "Espacio publicitario",
+    video: "Vídeo publicitario de Operor, 16 segundos",
+  },
+};
+const c = COPY[lang];
+const stamp = getDictionary(lang).adStamp;
+const operor = 'https://www.linkedin.com/company/operor-it';
+---
+
+<aside class="house-ads" aria-label={stamp}>
+  <div class="sponsored-slot house-ad">
+    <video class="house-ad__video" controls playsinline preload="none" poster="/ads/operor-ad.jpg" width="576" height="720" aria-label={c.video}>
+      <source src="/ads/operor-ad.mp4" type="video/mp4" />
+    </video>
+    <div class="sponsored-slot__copy">
+      <p class="sponsored-slot__marks"><span class="ad-stamp-badge">{stamp}</span></p>
+      <a class="sponsored-slot__name" href={operor} target="_blank" rel="sponsored noopener noreferrer">Operor: Sharper minds. Smaller bills.</a>
+      <span class="sponsored-slot__desc">{c.text}</span>
+      <a class="house-ad__cta" href={operor} target="_blank" rel="sponsored noopener noreferrer">{c.cta} →</a>
+      <span class="house-ad__owner">{c.owner}</span>
+    </div>
+  </div>
+  <div class="house-ads__open">
+    {
+      [1, 2].map((spot) => (
+        <a class="house-ads__spot" href={getPagePath(lang, 'advertise')}>
+          <span class="house-ad__owner">{c.space} {spot}</span>
+          <span class="sponsored-slot__name">{c.openName}</span>
+          <span class="sponsored-slot__desc">{c.openText} →</span>
+        </a>
+      ))
+    }
+  </div>
+</aside>
