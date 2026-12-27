@@ -59,13 +59,13 @@ const CONTENT: Record<Lang, AdvertiseContent> = {
     placementsIntro:
       'Four first-party slots are available. Each one is a static block on this site, labelled Sponsored and AD. There is no third-party ad script.',
     availabilityNote:
-      'None of these placements is booked by an outside sponsor. The homepage and the profession hubs show an ad for Operor, my own business, and two open spots at $80 each.',
+      'None of these placements is booked by an outside sponsor. The homepage and the profession hubs show an ad for Operor, my own business, and two open spots at $80 each for 1 month.',
     placements: [
       {
         id: 'featured-platform',
-        name: 'Featured platform row',
-        where: 'Homepage, in the platform grid',
-        body: 'One labelled row beside the six platform profiles. It suits a platform, tool, or service readers compare before they apply.',
+        name: 'Homepage top',
+        where: 'Homepage, at the top',
+        body: 'One labelled row at the start of the homepage. It suits a platform, tool, or service readers compare before they apply.',
       },
       {
         id: 'pay-index',
@@ -136,13 +136,13 @@ const CONTENT: Record<Lang, AdvertiseContent> = {
     placementsIntro:
       'Tarjolla on neljä oman sivuston paikkaa. Jokainen on staattinen lohko, jossa lukee Sponsoroitu ja MAINOS. Kolmannen osapuolen mainosskriptiä ei ole.',
     availabilityNote:
-      'Ulkopuolinen sponsori ei ole varannut yhtään paikkaa. Etusivulla ja ammattialasivuilla näkyy oman yritykseni Operorin mainos ja kaksi vapaata paikkaa, 80 dollaria kappale.',
+      'Ulkopuolinen sponsori ei ole varannut yhtään paikkaa. Etusivulla ja ammattialasivuilla näkyy oman yritykseni Operorin mainos ja kaksi vapaata paikkaa, 80 dollaria kappale kuukaudeksi.',
     placements: [
       {
         id: 'featured-platform',
-        name: 'Nostettu alustarivi',
-        where: 'Etusivu, alustaruudukossa',
-        body: 'Yksi merkitty rivi kuuden alustaprofiilin yhteydessä. Sopii alustalle, työkalulle tai palvelulle, jota lukijat vertailevat ennen hakua.',
+        name: 'Etusivun yläreuna',
+        where: 'Etusivun yläreunassa',
+        body: 'Yksi merkitty rivi etusivun alussa. Sopii alustalle, työkalulle tai palvelulle, jota lukijat vertailevat ennen hakua.',
       },
       {
         id: 'pay-index',
@@ -213,13 +213,13 @@ const CONTENT: Record<Lang, AdvertiseContent> = {
     placementsIntro:
       'Fyra egna platser finns. Var och en är ett statiskt block märkt Sponsrad och REKLAM. Ingen annonsskript från tredje part laddas.',
     availabilityNote:
-      'Ingen placering är bokad av en extern sponsor. Startsidan och yrkessidorna visar en annons för Operor, mitt eget företag, och två lediga platser för 80 dollar styck.',
+      'Ingen placering är bokad av en extern sponsor. Startsidan och yrkessidorna visar en annons för Operor, mitt eget företag, och två lediga platser för 80 dollar styck för en månad.',
     placements: [
       {
         id: 'featured-platform',
-        name: 'Utvald plattformsrad',
-        where: 'Startsidan, i plattformsrutnätet',
-        body: 'En märkt rad intill de sex plattformsprofilerna. Passar en plattform, ett verktyg eller en tjänst som läsarna jämför innan de ansöker.',
+        name: 'Överst på startsidan',
+        where: 'Startsidan, högst upp',
+        body: 'En märkt rad överst på startsidan. Passar en plattform, ett verktyg eller en tjänst som läsarna jämför innan de ansöker.',
       },
       {
         id: 'pay-index',
@@ -290,13 +290,13 @@ const CONTENT: Record<Lang, AdvertiseContent> = {
     placementsIntro:
       'Vier eigene Plätze sind buchbar. Jeder ist ein statischer Block mit der Kennzeichnung Gesponsert und WERBUNG. Es gibt kein Anzeigenskript eines Dritten.',
     availabilityNote:
-      'Keiner dieser Plätze ist von einem externen Sponsor gebucht. Die Startseite und die Berufsseiten zeigen eine Anzeige für Operor, mein eigenes Unternehmen, und zwei freie Plätze für je 80 US-Dollar.',
+      'Keiner dieser Plätze ist von einem externen Sponsor gebucht. Die Startseite und die Berufsseiten zeigen eine Anzeige für Operor, mein eigenes Unternehmen, und zwei freie Plätze für je 80 US-Dollar für einen Monat.',
     placements: [
       {
         id: 'featured-platform',
-        name: 'Hervorgehobene Plattformzeile',
-        where: 'Startseite, im Plattformraster',
-        body: 'Eine gekennzeichnete Zeile neben den sechs Plattformprofilen. Geeignet für eine Plattform, ein Werkzeug oder einen Dienst, den Leser vor der Bewerbung vergleichen.',
+        name: 'Oben auf der Startseite',
+        where: 'Startseite, ganz oben',
+        body: 'Eine gekennzeichnete Zeile am Anfang der Startseite. Geeignet für eine Plattform, ein Werkzeug oder einen Dienst, den Leser vor der Bewerbung vergleichen.',
       },
       {
         id: 'pay-index',
@@ -367,13 +367,13 @@ const CONTENT: Record<Lang, AdvertiseContent> = {
     placementsIntro:
       'Quatre emplacements internes sont proposés. Chacun est un bloc statique marqué Sponsorisé et PUBLICITÉ. Aucun script publicitaire tiers n’est chargé.',
     availabilityNote:
-      'Aucun de ces emplacements n’est réservé par un sponsor externe. La page d’accueil et les pages métiers affichent une publicité pour Operor, ma propre entreprise, et deux espaces libres à 80 dollars chacun.',
+      'Aucun de ces emplacements n’est réservé par un sponsor externe. La page d’accueil et les pages métiers affichent une publicité pour Operor, ma propre entreprise, et deux espaces libres à 80 dollars chacun pour un mois.',
     placements: [
       {
         id: 'featured-platform',
-        name: 'Rangée de plateforme mise en avant',
-        where: 'Page d’accueil, dans la grille des plateformes',
-        body: 'Une rangée identifiée à côté des six profils de plateformes. Elle convient à une plateforme, un outil ou un service que les lecteurs comparent avant de postuler.',
+        name: 'Haut de la page d’accueil',
+        where: 'Page d’accueil, tout en haut',
+        body: 'Une rangée identifiée au début de la page d’accueil. Elle convient à une plateforme, un outil ou un service que les lecteurs comparent avant de postuler.',
       },
       {
         id: 'pay-index',
@@ -444,13 +444,13 @@ const CONTENT: Record<Lang, AdvertiseContent> = {
     placementsIntro:
       'Hay cuatro espacios propios. Cada uno es un bloque estático marcado como Patrocinado y PUBLICIDAD. No se carga ningún script de anuncios de terceros.',
     availabilityNote:
-      'Ningún patrocinador externo ha reservado estos espacios. La página de inicio y las páginas de profesiones muestran un anuncio de Operor, mi propia empresa, y dos espacios libres a 80 dólares cada uno.',
+      'Ningún patrocinador externo ha reservado estos espacios. La página de inicio y las páginas de profesiones muestran un anuncio de Operor, mi propia empresa, y dos espacios libres a 80 dólares cada uno por un mes.',
     placements: [
       {
         id: 'featured-platform',
-        name: 'Fila de plataforma destacada',
-        where: 'Portada, en la cuadrícula de plataformas',
-        body: 'Una fila identificada junto a los seis perfiles de plataforma. Sirve para una plataforma, una herramienta o un servicio que los lectores comparan antes de solicitar.',
+        name: 'Parte superior de la portada',
+        where: 'Portada, arriba del todo',
+        body: 'Una fila identificada al principio de la portada. Sirve para una plataforma, una herramienta o un servicio que los lectores comparan antes de solicitar.',
       },
       {
         id: 'pay-index',

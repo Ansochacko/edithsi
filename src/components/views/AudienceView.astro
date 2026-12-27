@@ -213,6 +213,9 @@ const scamsLink = getGuidePageContent(lang, 'avoid-ai-job-scams');
   articleSchema={{ datePublished: CHECKED_ON, dateModified: CHECKED_ON }}
   noindex={content.isThinContent}
 >
+  <div class="container">
+    <SponsoredSlot lang={lang} placement="profession-hub" audience={slug} />
+  </div>
   {
     content.isThinContent ? (
       <section class="section">
@@ -220,7 +223,6 @@ const scamsLink = getGuidePageContent(lang, 'avoid-ai-job-scams');
           <span class="eyebrow">{t.audiencePage.needsContentNotice}</span>
           <h1>{content.h1}</h1>
           <p class="lead">{t.audiencePage.needsContentNotice}</p>
-          <SponsoredSlot lang={lang} placement="profession-hub" audience={slug} />
         </div>
       </section>
     ) : (
@@ -237,7 +239,6 @@ const scamsLink = getGuidePageContent(lang, 'avoid-ai-job-scams');
                 <p>{p}</p>
               ))}
             </div>
-            <SponsoredSlot lang={lang} placement="profession-hub" audience={slug} />
             <div class="btn-group">
               <a href="#matching-roles" class="btn btn--primary">
                 {t.audiencePage.matchingRolesHeading}

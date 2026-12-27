@@ -2176,16 +2176,21 @@ a.filter-pill:hover {
   color: var(--text-secondary);
 }
 
-.house-ads { margin-top: var(--space-6); }
-.house-ads .sponsored-slot { margin-top: 0; }
-.house-ad { display: flex; flex-wrap: wrap; gap: var(--space-4); align-items: center; }
-.house-ad .sponsored-slot__copy { flex: 1 1 240px; }
-.house-ad__video { width: 220px; max-width: 100%; height: auto; border-radius: var(--radius-sm); }
-.house-ad__cta { font-size: var(--text-sm); font-weight: 700; }
-.house-ad__owner { font-size: 0.75rem; color: var(--text-secondary); }
-.house-ads__open { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--space-3); margin-top: var(--space-3); }
-.house-ads__spot { display: flex; flex-direction: column; gap: var(--space-1); padding: var(--space-4); border: 1px dashed var(--warning-border); border-radius: var(--radius-sm); color: inherit; text-decoration: none; }
+.house-ads { display: grid; gap: var(--space-2); margin: var(--space-4) 0; }
+.house-ads .sponsored-slot { margin-top: 0; padding: var(--space-3); }
+.house-ads .sponsored-slot__marks { margin: 0; }
+.house-ad { display: flex; gap: var(--space-4); align-items: center; }
+.house-ad__video { width: 96px; flex-shrink: 0; }
+.house-ad__video img { display: block; width: 100%; height: auto; border-radius: var(--radius-sm); }
+.house-ad__owner { font-size: 0.75rem; line-height: 1.35; color: var(--text-secondary); }
+.house-ads__open { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-2); }
+.house-ads__spot { display: flex; flex-direction: column; justify-content: center; padding: var(--space-2) var(--space-3); border: 1px dashed var(--warning-border); border-radius: var(--radius-sm); color: inherit; text-decoration: none; }
+.house-ads__spot .sponsored-slot__desc { font-size: 0.75rem; line-height: 1.35; }
 .house-ads__spot:hover { border-color: var(--accent-text); text-decoration: none; }
+@media (min-width: 768px) {
+  .house-ads { grid-template-columns: minmax(0, 1fr) 260px; }
+  .house-ads__open { grid-template-columns: 1fr; }
+}
 
 /* --- Strict CSP Utility Classes (Eliminate inline style attributes) --- */
 .mt-space-6 { margin-top: var(--space-6); }

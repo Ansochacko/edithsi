@@ -245,6 +245,9 @@ const getLocalizedRole = (id: string, role: RoleEntry) => {
   title={t.home.metaTitle}
   description={t.home.metaDescription}
 >
+  <div class="container">
+    <SponsoredSlot lang={lang} placement="featured-platform" />
+  </div>
   <div class="stitch-canvas">
     <!-- 01 // FIELD REGISTRY (HERO) -->
     <section class="stitch-section" aria-labelledby="hero-title">
@@ -553,8 +556,6 @@ const getLocalizedRole = (id: string, role: RoleEntry) => {
               })
             }
           </div>
-
-          <SponsoredSlot lang={lang} placement="featured-platform" />
 
           <div class="btn-group mt-space-6">
             <a href={getPagePath(lang, 'compare')} class="btn btn--primary">
